@@ -1,0 +1,37 @@
+---
+title: "Part1_Replication"
+author: "Eunchong_Samuel_Kim"
+date: "2026-10-24"
+output: html_document
+
+---
+## Paper Overview
+
+Today Ukraine, Tomorrow Taiwan? Assessing US Reputation and Deterrence across International Crises by Myrick and Wang explores the question of “when do a defender’s past actions in a crisis impact a new challenger’s policy preferences and outcomes in an entirely separate crisis?” by testing three underlying assumptions in the existing literature on Cross-Crisis Reputational Deterrence (CCRD)—a hypothesis concerning whether a state’s weak response to an international crisis raises doubts in another state about its resolve to uphold its commitments. Of these three underlying assumptions, the literature on “deterrence by reputation” is our focus because of its central position and statistical relevance. The paper investigates whether the causal logic of the assumption—“that a challenger’s foreign policy position on a given issue is substantively impacted by expectations about how its adversary (the defender) will behave”—is consistent with Chinese public opinion. Interestingly, this causal relationship yielded evidence that the predictions of CCRD were insufficient in explaining whether perceptions of the US response to Russian aggression against Ukraine would raise the Chinese public’s assertiveness toward Taiwan. In other words, the reputation of the US had little deterrent effect on Chinese public opinion. This is because the assumption was ultimately violated: the Chinese public held relatively firm beliefs on the Taiwan issue, undermining the proposed causal logic even when controlling for variables including demographics and age. This research not only helped assess the overarching CCRD hypothesis but also shed light on the specific conditions that may further contribute to our understanding of reputation in international politics.
+
+## Replication
+
+## Published and Reproduced Results
+
+| Variables    | Published     | Reproduced          |
+|--------------|---------------|---------------------|
+| Weak Frame   | 0.090(0.069)  | 0.08974 (0.06851)   |
+| Female       | -0.278(0.071) | -0.27775 (0.07123) |
+| Age (35-54)  | -0.030(0.087) | -0.03006 (0.08726) |
+| Age (55+)    | -0.372(0.095) | -0.37234 (0.09462)  |
+| Han          | 0.242(0.197)  | 0.24174 (0.19655)   |
+| Urban        | -0.226(0.227) | -0.22618 (0.22679)  |
+| College      | 0.393(0.096)  | 0.39337(0.09612)    |
+| East China   | -0.074(0.077) | -0.07406 (0.07682)  |
+| Constant     | 0.800(0.290)  | 0.80032(0.29022)    |
+| Observations | 1,002         | 1,002               |
+
+
+## Discrepancies
+
+The results shown in the published paper and my replicated data are essentially the same. The minor differences between the two sources would be how some of the variables were named (e.g., reputation_treatment vs. “Weak Frame”) and how the published results rounded their figures to the third decimal place.
+
+## Data Pipeline
+
+In the codebook, the authors indicate that `open_end_response_coding.csv` contains manually coded open-ended responses, while `reputation_us_china_data.csv` contains the original survey data. The codebook also states that the variables used in the analysis were recoded, transformed, or derived from the original data, and this construction code is provided in their replication file.
+
