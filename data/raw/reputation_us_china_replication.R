@@ -23,7 +23,7 @@ lapply(package, FUN = function(X) {
   #setwd('/Users/cw/Library/CloudStorage/OneDrive-UniversityofIdaho/Research Papers/Reputation Ukraine and Taiwan/data analysis')
   #setwd('~/Dropbox/Documents/Research/Reputation US-China/ISQ Replication Materials/')
 
-d <- read.csv("data/raw/reputation_us_china_data.csv")
+d<- read.csv("reputation_us_china_data.csv")
 names(d)
 
 d2 = d

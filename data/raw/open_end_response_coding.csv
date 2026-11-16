@@ -1,0 +1,1019 @@
+"ResponseId","ukr_taiwan","ukr_similar","ukr_different","Strategic_value","US_involvement","Sovereignty","Domestic_politics","Great_power_politics","International_community","Ethno_identity","No_specification","Others","Low_quality","Notes","History","Power"
+"R_24dURV17tAcGJDe","Different",NA,"地理，价值，实质。",1,0,0,0,0,0,NA,0,0,0,"Not sure if ""geoprahy"" here equals the geopolitical value of Taiwan, could be geographcial proximity",0,0
+"R_REJR4dRVsrlZbnH","Similar","差不多同一性质",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_AHvBksXuKvLgysh","Different",NA,"领土主权",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1CDUy7QHxVJZJOh","Similar","都是同一位置",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1lxBzWemnHJEu54","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_er0deNgTdk85xT3","Different",NA,"这是国与国之间的纠纷而台湾和中国是国内之间的斗争",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_x4RMtVlis7WMQ1z","Different",NA,"乌克兰是国家与国家之间的安全争端，台湾问题却是一个国家内部的问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3vCDSGrCVAIwh2N","Different",NA,"理财产品",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3LcYfRG902CHID7","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3pm33NAtg04l3RA","Different",NA,"大陆和台湾的关系纽带比较紧密，历史原因台湾本来就是中国的，美国根本不占理，台独只是跳梁小丑罢了，相信国家领导人的决策",0,1,1,1,0,0,NA,0,0,0,"I interpret “跳梁小丑”as indicating the imbalanced power between China and Taiwan; I coded Others as 1 here because the reponse mentioned historical reasons",1,1
+"R_3kmQE5mkLE1NGec","Different",NA,"台湾是中国的国土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_242j7lrJOaTuGAb","Different",NA,"我国强大",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_2cdNwPgwmjXPyWV","Different",NA,"台湾一直都是属于中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2dNfhQm6tlDmF0i","Different",NA,"台湾是中国的固有领土，乌克兰曾经是俄罗斯加盟国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Wj2eQ9xPVVlSt7b","Different",NA,"n",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2CNbMiUbb4CKi6K","Similar","都是应该收复的地方",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3rZLN3NlMqtregp","Similar","角色一样",NA,0,1,0,0,0,0,NA,0,0,0,"It's blurry what ""角色一样” actually refers to, based on the context I coded sovereigny as 1",0,0
+"R_AMb2GObJodkp0cN","Different",NA,"国家规定",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_bBjfkCoYqJMASMV","Different",NA,"1.地理位置的不同，2,处理问题的决心和意志是不一样的。",1,0,0,0,0,0,NA,0,0,0,"The response mentions ""resolve""here, so I coded Others as 1; Also, here the response stresses the geolocations of Taiwan/Ukraine, which not necessarily equals geopolitical values",0,1
+"R_2EaFH7M78xadTwR","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_22DJDiZyVfuCDFW","Similar","都是属于国家的一部分，要实现真正的统一",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QtS76lrKCNEw2Y","Similar","战争",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_274nhwc0c3WeTYI","Different",NA,"政治",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_tDK1uft16IOuRRn","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3JlNQkX7YuphF2d","Similar","他们的实力和对手都相差悬殊。",NA,0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_bJBgzp9pCDzKucN","Different",NA,"乌克兰和台湾是没有可比性的。台湾属于中国不可分割的一部分，是历史遗留问题，管理台湾是中国的内政。乌克兰局势发展到今天，原因跟多国经济贸易相关，是国际问题。",0,0,1,0,0,1,NA,0,0,0,"Again, the response mentions historical reasons, not sure if it's the same as ""sovereignty""",1,0
+"R_xcuPK0cuqvVfjXz","Similar","都于美国背后支持有关系",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_UfNSPavqJgAOjxT","Different",NA,"被国际社会和联合国认可的独立主权国家和不被大多数国际社会成员及联合国认可的具有不完全主权地位的地区政体之间的差别",0,0,1,0,0,1,NA,0,0,0,NA,NA,0
+"R_2ATgfvi5qFhxl8I","Different",NA,"乌克兰是一个主权国家，台湾问题是中国内政。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2q2yb5LJAxzhvCs","Different",NA,"台湾就是中国的，狗美国滚出去",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2bHkdNRMNQAmekp","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1P8irNnwNwSPmnI","Different",NA,"不是一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_b8InuTV3pzx9XTb","Different",NA,"本质上不同，乌克兰是主权国家，而台湾纯属中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2pKcGqs7YDjMrsL","Different",NA,"台湾本是中国不可分割的一部分 不存在任何异议",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_5t2Ba9aKA0qXvd7","Different",NA,"台湾原本就是属于中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2AG8T06g23aaMGt","Similar","都有内政问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_cVmTBth8l9Jspcl","Similar","都是一个国家的人",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ZKSp87JWMjiVCI","Similar","都有美国的参与",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3p3xzXHpARvz3qL","Different",NA,"台湾在国际供应链的地位高，地理环境",1,0,0,0,0,0,NA,0,0,0,"Again, the respondent mentions the geopolitical environment, which may not necessarily equal the geopolitical value",0,0
+"R_ToWnODey0Pfgg8N","Different",NA,"力量更加悬殊",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_3IaWuv0a0abiCdt","Different",NA,"武装方面不同",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_2SGOSsAWgRXmo9f","Similar","同样都是美国在参与",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2EAkRymBa5xmF6l","Similar","一样是收服以前属于自己国家的领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_5AW1D3d9qf5uX4d","Different",NA,"台湾本来就是中国的领土，收复台湾只是时间问题。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1OMPtXzHCOzc07L","Different",NA,"乌克兰是国与国之间的战争，而台湾是中国的一部分，只是中国部分领土的战争",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_23epHRaGyQRNqGl","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_xDvDt3voMiY8E2l","Different",NA,"不是一个级别",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_0JLs9XTho7WPJcJ","Similar","积分符合法规和规范化规范化规范化的规范化符合规范和规范化股份恢复对话的发挥地方",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2xSjtcaj5rkMzwK","Similar","As Russia wants to control Ukraine so also China want to control Taiwan",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_7R4SvZbETZfzbq1","Similar","都受到美国的影响",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2dHcYiSWdavNnc7","Similar","都是内政，同根同源",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1ptFrV9IGdJLDYB","Similar","都受到美国的影响",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QKHcbsN59cgwML","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_W6yWnV8WRNfsHU5","Similar","头目哦啦啦咯了可饿几楼哦咯哦来咯咯哦来咯咯哦来咯咯咯哦咯来咯哦lol",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1ISOfNL5uMK09Nb","Similar","斗争",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_OPd8RDoXyXHdWDL","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_22VbhmHTrbeI5KY","Different",NA,"台湾是属于我国的领土，而乌克兰和俄罗斯是两个不同的国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3gN8y4eUYPZkLtx","Similar","东方天郡",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1Ediks6c61RexoD","Similar","换一台",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2SJ1perp0PGkfkb","Similar","内政问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2RXn9R2BRsQMD2v","Similar","尔浩特",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_TurmNNKhqkYhxWF","Similar","斗争",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2qkiGOPtbOm47mj","Similar","the same time to be on w us and I'm so much",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3ivVrwWU1sDexoH","Different",NA,"台湾问题属于中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3iO83TFgfD2AuG6","Similar","怒火就饿阶梯摸腿科技咯属地累趴了可立克踢球铁腿特技铁西",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_UQKT0ZKceZAaJot","Different",NA,"台湾属于我国自己内部的问题，乌克兰属于国际问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Du8fUfgNlesxazn","Different",NA,"一个国际一个国内",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_CfydtO8MO1dk7El","Similar","懂的都懂好吧",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_25YDeNXs6xZ1FBq","Similar","第三方规范的固定分隔的发鬼地方个地方官的观点郭德纲",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_0oEBPtYa0sE4aTn","Different",NA,"背后的国家和政治力量",0,0,0,0,0,0,NA,0,0,0,"Not sure if the answer means China/Russia's capability or the balance of power is different, perhaps Others should be coded as 1.",0,1
+"R_3EuqZLCvpres4ts","Different",NA,"乌克兰俄罗斯问题，是两国之争；然而台湾问题，是中国的内政问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1o6AWIK7GjqTvYe","Similar","山东人日语课",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3szZMCFz0PRgWcJ","Similar","山东人日语课",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_e2HLlWGlG7wE9a1","Similar","山东人日语课",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1kU2DWrlmx43jbV","Similar","相同‘根源同属一中",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_9zezSRu5SLxCP6N","Different",NA,"有关定位上，这也是最本质的，乌克兰是一个主权独立的国家，而台湾根本就是中国的一个省。这个事实，导致冲突的情况是非常不一样的。台湾这个地区所面对的是，和平统一与武力统一之间的抉择。而乌克兰这个国家那边所面对的就是，要不要当欧美反俄的滩头堡，要不要抵抗入侵",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1pVEx8IRkbg0mNa","Different",NA,"大陆和台湾属于同宗同族，台湾是中国不可分割的一部分，然而，乌克兰问题，是两个国家之间的斗争",0,0,1,0,0,0,NA,0,NA,0,"Mentioned historical origins",1,0
+"R_3exYBVcwRRZQtK1","Different",NA,"台湾地理位置没有乌克兰那样紧张",1,0,0,0,0,0,NA,0,0,0,"Again,geopolitical environments rather than simply geopolitical values",0,0
+"R_WeCy0Nr4IZsp8Rz","Similar","美国不会帮助",NA,0,1,0,0,0,0,NA,0,0,0,"The response says that the US would not help, which seems to imply the US's non-involvement, don't know if I should code ""US involvement"" as 1 then.",0,0
+"R_2WZuKpYIIvbTBN8","Similar","复古好看那么不那么忙吗",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2SC62icPHLFd0Bc","Similar","为联合国",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,"These three are the same and all mention UN, but not very readable",0,NA
+"R_2OUcz8j9yzPlxeD","Similar","为联合国",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2Ua2C4bddvuYtZl","Similar","为联合国",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_12534JS4LoOBD9V","Different",NA,"不是一个等级",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_6X1LSBcnCXTkTFT","Different",NA,"中国的政治和美国不同的观念",0,1,0,1,0,0,NA,0,0,0,"The response mentions that China and the US has different political ideologies/beliefs, I coded it as domestic politics since it implies regime types. But I am not sure if this can be ascribe to domestic politics.",0,0
+"R_31hJVcZzD1FP35f","Different",NA,"乌克兰的历史问题和台湾的历史问题不同",0,0,0,0,0,0,NA,0,0,0,"The response doens't explicitly mention sovereignty but only mentions the conflicts have different historical origins",1,0
+"R_1hEWhrFXu3LHI1W","Similar","巩固自己國家的主权。",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_cVjKl5HCEtVKBdT","Different",NA,"美国视中国是第一竞争对手，它会借台湾削弱中国的实力，所以一定会出手，只是出手的程度问题而已。在乌克兰，美国是拱火，置身事外获得好处",0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_32OZiBkjQPBy7xw","Different",NA,"俄乌是外交问题，台湾和中国大陆是内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Pk7rXtk56dM3pQ","Similar","会尽快回复",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3kOfMWxvj7Iz6Yr","Similar","会尽快回复",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_125B06oU8HBTNtA","Similar","会尽快回复",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_72hDOKdvF8Tu3cZ","Different",NA,"结核杆菌",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1mJaUL2Eq42ZUCt","Different",NA,"发给复合弓",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2tol97b1esBpzz8","Different",NA,"乌克兰是国际问题，台湾是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_9GIBItH1fB67ZId","Different",NA,"台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_21aevDG7gzZ0kTp","Different",NA,"因为台湾自古以来就是中国不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,"Mentions historical reasons",1,0
+"R_vYtGeW9lO20v1Ul","Different",NA,"乌克兰是一个主权国家，而台湾不同大陆一直没有同意其独立性，早晚都要收回来的。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_273cVmslDzl5ZQ6","Different",NA,"无",NA,NA,NA,NA,NA,NA,NA,1,NA,NA,NA,NA,NA
+"R_2Pt0bhoHqK0ZjES","Similar","边境安全和领土完整",NA,1,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_SAxsyERN9yTIjDz","Similar","都是政治傀儡",NA,0,1,0,0,1,0,NA,0,0,0,"The response seems to imply great power politics or US involvement here, but it is not clear.",0,0
+"R_1jDhaAsl9rVjwKy","Similar","阿萨德发放",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2VQ7gCc4dzTgzGi","Different",NA,"国家与地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2TLyu9HGd1NLQsp","Different",NA,"来了魔图时间咯某件连卡佛努力glad哦拒绝咯music本土流泪去啦fox图旅途默默你去啦佛祖老K",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1DBkuFVyVMEr8II","Different",NA,"无",NA,NA,NA,NA,NA,NA,NA,1,NA,NA,NA,NA,NA
+"R_2zvuwUOH7b3UC4S","Similar","乌克兰和台湾本身不是问题，问题是站在其背后的欧美国家，只要欧美国家反应在可接受范围，那么就可以动手了，这就是相似之处。",NA,0,1,0,0,1,1,NA,0,0,0,"It mentions European countries, don't know I should code international community or others here",0,0
+"R_2U5UQsi2cK5TAzj","Different",NA,"乌克兰是个独立国家，台湾只是一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_zUzjEcbInR758wF","Different",NA,"乌克兰相对于俄罗斯和台湾相对于中国的属地不同，台湾是中国不可分割的领土。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1QostKLprVu7su5","Similar","都在抵抗中国",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,"This response mentions China but it doesn't make sense",0,NA
+"R_3qmTcAKpkc7zWF1","Similar","Not only person and",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3L7LDBr4PDJfcHi","Different",NA,"台湾自古以来就是中国领土的一部分  台湾问题是中国的内部事务",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3qs1epGdU0yhPsn","Different",NA,"实力",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_bkZyPtjodLr0aSB","Similar","GV叫你米莫民还不能哦莫莫莫还不摸摸摸摸",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_27BGw6olkZFcKc3","Similar","地理位置和战略地位，还有历史情况和目前现状",NA,1,0,0,0,0,0,NA,0,0,0,"It mentions historical reasons and  geolocations.",1,0
+"R_9YvuVF62VzQU4RH","Different",NA,"国家各地区不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3k0KHRuYG3YZN5s","Different",NA,"不会拖那么久",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_OppZ3eGO447Zdlv","Different",NA,"乌克兰是什么情怀，这个我个人不是很了解。但是台湾是我们的，我们的血脉，ta不能就那么被美国给……中国人一直不都是绵里针吗。",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2tsbUDGNLTFsWd0","Similar","年休假辛苦辛苦想，多开心哦串串香，看到就想笑就行想",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1CCGpVo4QyR6kQJ","Different",NA,"不清楚自己的地位",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_246NigIMkOkqorB","Different",NA,"不清楚自己的地位",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1DA8lwsh7Ipm1km","Different",NA,"不清楚自己的地位",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_sbpSCXJueQ1WFr3","Different",NA,"台湾是中国的领土，任何国家无权干涉",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2U9hAIsygO8q3zE","Similar","23132",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_24cmTst2vz3YX5P","Different",NA,"台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1g1p2GeqydPi6ld","Different",NA,"台湾是大陆不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1CeIE0snAgCvSbM","Different",NA,"基本问题不一样",0,0,1,0,0,0,NA,0,0,0,"I coded this based on the context",0,0
+"R_3oEZHMVCLTaY7rz","Different",NA,"咯哦哦垃圾去啦嗯哦啦经开区退咯摸鱼考虑唾沫墨迹来咯哦哦墨迹经济区来咯摸鱼KKK",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3DcLmKrHdSL3UjD","Different",NA,"台湾自古就是中国的一部分。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_299UeZ4yeJyxaFF","Different",NA,"因为台湾的合法性，台湾一直是中国的一个岛屿，而乌克兰则是与俄罗斯分裂了",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_12zkRcg6P4Qowov","Similar","同样的军事政治地位",NA,1,0,0,0,0,0,NA,0,0,0,"It mentions the similar political and military status/capability but doesn't indicate whose status/capability",0,0
+"R_1MTjktiDiTmlIqN","Similar","不知道怎么说",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2rqeFe2biU5isOR","Similar","都在日程上",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3prloncDWxGg1Pj","Different",NA,"嗯体改农历，人记错豆蔻，退了木瓜厄运佛母几哈，什么国服了么啦，接你就哦呦囧，胜利弄",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1Ejv2kIanSTGvkK","Different",NA,"祖国统一",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1jPclVf5JQ9vAUm","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_4JzJ2kPVDESbJip","Different",NA,"43",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_DIRelb3a89bLiNP","Similar","the most beautiful woman is what happens",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1igkJIyMSAFrCzq","Different",NA,"乌克兰是一个独立的主权国家，台湾不是一个独立的主权国家，台湾一直是中国不可分割的一部分台湾问题是内部问题，",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2eaSyJWHX5iE7Po","Different",NA,"俄罗斯与乌克兰是国家间矛盾，俄罗斯需要战略安全。台湾是中国人内部问题，是家务事！远在太平洋另一边的美国插手中国人的内政本身动机不良，只是打着各种幌子遏制中国发展！",1,1,1,0,1,0,NA,0,0,0,NA,NA,0
+"R_ptmOvIZZjikD7hL","Different",NA,"性质",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_12suz6Ioqzo0BYg","Different",NA,"性质",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2feBFxc5s0WswBu","Different",NA,"性质",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_Xh3Mck4RAFBdDLH","Different",NA,"性质",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_24CS9F2qoRt1SIY","Different",NA,"乌克兰是一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Xgm48MjUZkwAYE","Similar","好，好吃可高兴狂拽酷炫可高兴开心果",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_25yhNi8jPDAJjj0","Different",NA,"国家立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3JJHnOLpDf3Qhw9","Different",NA,"台湾问题是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3gN6ZxNkOWS34X2","Different",NA,"台湾比乌克兰弱太多，中国如果动用武力，短时间就可以解决",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_3MFi9hPHPdW2uqh","Different",NA,"这个不好说，涉及个人",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2pYmf9HtgIivoYU","Different",NA,"好像哦开心看房子可搞笑可搞笑看分享科学课下课同学",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_12MAKEd213CkM8N","Different",NA,"塘渡口大一丢丢圆通都可以天天都可以天天大太阳可以听到呀",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1IWZ8ZEtdtXIzHA","Similar","说不清",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_VXy53tCLb1o1oel","Different",NA,"因为台湾就是中国不可分割的一部分，中国实行一国两制，不会对自己家人动用武力，因为这样会伤及无辜，中国是一个爱好和平的国家，从来不主张武力解决问题",0,0,1,1,0,0,NA,0,0,0,"It mentions that China would not use force to unify Taiwan, which I coded as Others",0,0
+"R_2QAKTtFXCciK5Rt","Different",NA,"乌克兰是一个独立的国家，台湾是中国领土不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Ti7uNoPUYPOTp8l","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1opYtUFNgFT1K5m","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_4YjCd3N9PRXiZnH","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_28BpYlLoLTH7Alo","Different",NA,"主权国家与中国内部问题间的区别，性质完全不同。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_OjpUT27oiH2XaN3","Similar","As Russia want Ukraine so China wants Taiwan",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2uD1vUq7AE7Vcv2","Different",NA,"乌克兰是一个独立的国家，台湾只是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Qocok3E5sHsGPp","Different",NA,"台湾自古以来就是我国的领土，",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3I9rnPnDWHoE1pI","Similar","美国观望态度",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_28CBc6u9J82IHPs","Similar","国际地位和军事位置",NA,1,0,0,0,0,0,NA,0,0,0,"It’s unclear which country this response is talking about",0,0
+"R_1Hcb8ln71cND4fH","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_10ugFemHMs0ALBx","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_ApWQIlanZ0muAjn","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2YufImThIeZnidz","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_bmhYaYwS1i09F8B","Similar","都彪呼呼的",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2D8oaLdytJZXnrR","Different",NA,"国家立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_qL9FZ7dafy6RGU1","Different",NA,"国家立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1jZo2WZsExRPONi","Different",NA,"台湾属于中国领悟，而乌克兰不同。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1nOXwYojYpsjyjO","Different",NA,"乌克兰本身就是一个分裂地，但是，台湾是中国不可分割的一部分是中国主权和领土完整，两者是没有可比性",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1NazcTndfQzIIf2","Different",NA,"没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2wSsIAOVjapbbek","Different",NA,"中国是一个爱好和平的国家，对台湾问题，一直是以和平方式解决。一国两制，台湾是中国的领土。不容置疑，",0,0,1,1,0,0,NA,0,0,0,"Again, this response says these two cases are different because China would not use force to unify Taiwan",0,0
+"R_3J2fWIdO6hI8Ia9","Similar","二战结束了，台湾问题就没解决。乌克兰问题是苏联解体后出现的问题。都是20世纪的问题。有很大相似点",NA,0,0,0,0,0,0,NA,0,0,0,"This response is purely about the historical origins of these two conflicts",1,0
+"R_3F3DjNkzL895FLu","Different",NA,"乌克兰是独立的主权国家，联合国安理会会员国，台湾只是中华民国或者中华人民共和国的一个省，不管是中华人民共和国还是中华民国，都是中国，china.",0,0,1,0,0,1,NA,0,0,0,"It specifically mentions UN and I don't know if I should code international community or Others as 1",0,0
+"R_vMjGvBh8SWpe38l","Different",NA,"台湾与大陆本质上是一个国家，乌克兰与俄罗斯是两个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3GE8rjQT2SZ8iVn","Different",NA,"乌克兰是一个独立的国家，而台湾只是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1jTYRsEUdpifdn4","Similar","无",NA,NA,NA,NA,NA,NA,NA,NA,1,NA,NA,NA,NA,NA
+"R_1OBUeNF3o0bWWUc","Different",NA,"无",NA,NA,NA,NA,NA,NA,NA,1,NA,NA,NA,NA,NA
+"R_3rTavNiGPOZ7sM7","Different",NA,"国情不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_vIZDvC9wnEW3WGl","Different",NA,"基本的诉求不一样",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1OT3N1NM1z90I6U","Different",NA,"两者没有可比性，台湾是中国领土主权完整的不可分割的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3HG5tdGQ5Ghlfe6","Different",NA,"台湾从古至今都是中国的领土 不可分割 乌克兰已经独立成一个国家 有本质差别",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_31M09y2nv449MFQ","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_21sVjQlzSGyIXIi","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1mk2VDwRjibeJpc","Different",NA,"台湾问题是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Nq6y5c7S9RjJ97","Similar","都是美国操控",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Qui3UN7m1mF3Z2",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_roHNRqymdRkpRzb","Different",NA,"政治标准不一样",0,0,0,1,0,0,NA,0,0,0,"It seems to imply that the regime types are different, but this one could be coded as low quality",0,0
+"R_3fvHoX0ngxwJfIh","Similar","民族统一，领土安全",NA,0,0,1,0,0,0,NA,0,0,0,"It mentions national security so I coded startegic value as 1 here, not sure if that's right",0,0
+"R_2QgMIFDMEtquX5m","Different",NA,"台湾问题是中国内部的事，是中国内战遗留问题。俄乌矛盾是美国为了控制欧洲制造的麻烦，是北约东扩的后果，是欧洲人在被美国人玩弄。",0,1,1,0,1,1,NA,0,0,0,"Again, this one mentions the historical origins of the conflicts, so I coded Others as 1. Also, it mentions NATO and European countries and I am not sure if I should code international community as 1",1,0
+"R_zZ3v2hreYuHgsLL","Similar","都有美国",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2sTh2eJ6YOYcfxv","Different",NA,"台湾本来就是中国固有领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2z5XhCuCLRDsRzN","Similar","乌克兰和台湾原本都属于一个国家的领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_yy8PGSndIz5eFZ7","Different",NA,"台湾属于内政，其他国家无权干涉。乌克兰是主权国家，不能随意军事干预。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_beYQJiXdQ9e7d97","Different",NA,"666",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_bkg4cL3LP49KENj","Different",NA,"666",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2fwEWQGzZQYwa72","Different",NA,"666",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3qijIloU1AqpMS5","Different",NA,"666",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1rvtyeDvQX0L4cr","Similar","都是固有领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3m2jTsdboE8c0dm","Different",NA,"国家立场不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_22JhjFPjvSDRcpJ","Different",NA,"国家立场不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_1GUELjwE8EAeYi2","Different",NA,"台湾是中国的领土 虽然台湾高层各种操作 但终归要回归 乌克兰 已经是一个国家 有不用的差别",0,0,1,0,0,0,NA,0,0,0,"This response sort of mentions Taiwanese politics.",0,0
+"R_3jettSBWyN0NOgi","Different",NA,"不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_eEaL9WqO8jr7PY5","Different",NA,"两者根本没可比性，台湾是中国主权的完整是不可分割的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fIsbkQq1dZouZw","Similar","政治相同",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_tVAvajzPInKjiWR","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_22OZUfg156IkAbv","Similar","都是美国在背后支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_RlYGhibtChmgdep","Different",NA,"台湾是中国固有领土，乌克兰是俄罗斯的缓冲屏障",1,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_ePOM4N5Hg73BNRL","Similar","都是美国在背后支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2e4mXArDgF5xRjO","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2R9yAazUIe1zdYX","Different",NA,"发货近近景近景家",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1IAcAsrvVRkZzLb","Different",NA,"乌克兰是一个主权国家，而台湾是中国的一个省份。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3dFGFILkc8KdBLI","Different",NA,"gghhjjjj",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3MMXqso6DDJkq1u","Different",NA,"不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3QYMnxt1Rv3KfEL","Different",NA,"不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2wHyby2Bph8NIgE","Different",NA,"不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3fIAjhvOKoyE4gW","Different",NA,"台湾属于中国领土，乌克兰是独立国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_VKYP1c1eNtZToT7","Similar","都是一样的无脑，自大，狂妄。听从美国的话自取灭亡。",NA,0,1,0,0,0,0,NA,0,0,0,"Don't know if I should interpret the ""无脑，自大” as target capability is low or simply ignore these words.",0,1
+"R_3e3nmbeAK7veRVa","Similar","都是美国对外控制",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_TiwlTAMeTTo5KiB","Similar","都是美国的政治傀儡",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2aPGQGfRQsKWCMN","Different",NA,"乌克兰是两国之争，台湾是中国内政。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3qONrBHPM3CfhYF","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_25Nq30sFF6p5Kxx","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_419vHYElm0FoGwV","Similar","都彪",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1owegxb9ajCGivN","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1LAOnhnnmhu8CQZ","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2bJLcwofjzOYJ6N","Different",NA,"好像听说过开工资可搞笑可搞笑看很辛苦的看到",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2drQRDCdON4bd2G","Similar","迷路还要我去鸡腿吗",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_264QnRNYIFEzKQH","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2P6g4u8ZRWuFS2C","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2afxBHv2h64iJX9","Different",NA,"乌克兰的情况是美国挑琐的。台湾是中国内政问题。",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2TFUKsgLlBb8TMa","Different",NA,"123",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_rlEHeHXU5wtGFJD","Different",NA,"123",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3lMIxrcR1eCrZIj","Different",NA,"回去啦fox无图时间啃着最好了5嗯最近年",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1JR6qjnT8JNgeuy","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2wgkxvFvSQa6NGS","Different",NA,"乌克兰是主权国家 台湾是一个地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3M6u1cwMf0X5YGC","Different",NA,"过户聚聚聚聚聚",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3MuuFZ77rAdncnp","Different",NA,"乌克兰是个国家，台湾是地区，台湾是中国固有领土，台湾问题属于中国内政，中国内政不允许也不容许他人指手画脚",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2xDA6W7PFiH3PwM","Different",NA,"乌克兰🇺🇦是主权国家，经济差，台湾省是中国一部分，中国内政。",1,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_BSsMMdL032ShUdj","Different",NA,"一个是完整国家，一个是国内事物",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_yKh7okzz0ScDPGN","Similar","都听美国的没有好下场",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_diDUyvcDSzBltMl","Different",NA,"乌克兰是一个独立民主的国家，而台湾是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2VxOJbqqKuLCI9b","Different",NA,"乌克兰是一个国家，而台湾是中国的一个地区，",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fvqUx7YidBXSvq","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2aluKCnP9Jha7SD","Different",NA,"不是一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2D2HTxw7y6AqqN7","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2S7VLhGdpbOllcr","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3RgUpwgnfid6y52","Similar","doushimeiguozaihoumianshihuai",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_UgOjSYALUJwTCYF","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2qDcTDNQTAnhljW","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_e9wFKgRiBgBboAx","Similar","都是属于美国在后面控制",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_CmgOaPcn0ORsHtf","Different",NA,"政权",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_DlfSJy0nUM4qMjD","Different",NA,"政权",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_3htqbGaco25S24G","Different",NA,"政权",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_qOtiNRcR1z1F9cZ","Different",NA,"政权",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_ylovq56khKUgTFD","Different",NA,"乌克兰的情况是两个主权国家之间的武装冲突，而台湾是中国领土的一部分，跟夏威夷属于美国领土一样的性质，这是中国内政范围内的事情，应由海峡两岸的中国人对话解决。台湾跟中国大陆同属一个国家，是国内战争产生的两岸分治，台湾地区的政权是非法政权、割据政权、流亡政权，不为全体中国人民所认可。",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1HhhrqP90Ra5hJF","Different",NA,"乌克兰是国与国之间的事务，台湾是中国国内事务",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1BWdctGkDWqTSvX","Similar","一大一小，一强一弱，意见分歧。",NA,0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_2uKaOgtfeLNOqZe","Different",NA,"国情不一样",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_31h09GzTs5ZlRrb","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2zZ6Gl5JpAKTVAy","Different",NA,"台湾问题属于中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_22lUfNE3GkyD6Sn","Different",NA,"两者没有可比性，台湾是这个主权和领土完整不可分割的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_12QLr3qWQeWld0K","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1ooSXn1sXMcj2lF","Different",NA,"领土历史问题不同，历史遗留问题不相同",0,0,1,0,0,0,NA,0,0,0,"I interpret the historical origins the reponse mentions here as a different reason from sovereignty",1,0
+"R_29dgJm4sXjEgA9p","Different",NA,"乌克兰是大国之间的博弈，是国际问题，而台湾本是中国不可分割的领土，是国家内部的政治问题。",0,0,1,0,1,0,NA,0,0,0,NA,NA,0
+"R_1Fx4nyMl4JY51po","Similar","地理位置和军事重要性",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3e2AvbXLt69wOAD","Similar","期待",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_5ngv77BRpHsbaDf","Similar","都可能发生战争",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2cvbUNKRZYZHzAq","Different",NA,"台湾是中国固有领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1fjWlt6dRuM7B0l","Similar","都应该被收复主权",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_XtXox0DOjAgWsLL","Different",NA,"两者根本就没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2V4j9Ms3DPMwazN","Different",NA,"666",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_10NlqZ1QsCW8ADx","Different",NA,"形势不一样关系不一样",1,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2UbwLBYtmWiGhLX","Different",NA,"台湾面对的是中国",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_T1Lhq2RtXkn5rcl","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1MJM41sqJk02wPV","Different",NA,"俄乌是两个国家的矛盾，台湾问题是我们国家的内部问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_277FQEx1xPemjzr","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2Pb6lNN6kONIjBy","Different",NA,"历史",0,0,0,0,0,0,NA,0,0,0,"Mentioned historical origins",1,0
+"R_3fxCcHXZylph11O","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1mWsSLgaOFIFIaG","Similar","都应该统一领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_A0quWXDolwlkl4R","Different",NA,"乌克兰和台湾不是一个地区，在亚洲台湾的影响太大，包括日本，韩国等美观盟友，这点和乌克兰完全不一样",1,1,0,0,0,1,NA,0,0,0,NA,NA,0
+"R_3PM4L5aqmBWcTFb","Different",NA,"台湾问题完全是中国的内政，乌克兰问题则是俄乌两个国家之间的争端。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3Mfh3xYkkqq8N5B","Different",NA,"233",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_5vaic2rtRmLtsZP","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_Xi8hJWGY5fOGg01","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3dZkues61XS1OXv","Different",NA,"乌克兰是主权国家，而台湾只是中国的一个省，二者不可一概而论。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2w0l7fQb3RKu5bi","Different",NA,"台湾是中国固有领土，它只是一个行政区域，并不是有主权的独立国家，跟乌克兰没有可比性",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_26l5mr9bXg6yqQ2","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_a2TvhiiHRKBXjjj","Similar","哦救救我考虑吐了咯考虑图",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2CwaBrXXr0sRgOV","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2aDX4lv6IyXpIbJ","Different",NA,"乌克兰是一个主权独立的国家，而台湾是中国的一个省，是中国领土不可分割的一部分，台湾问题完全是中国的内政，不允许任何外来干涉。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_ZytWD21FRSJ0pGh","Different",NA,"乌克兰是自己国家的主权，台湾是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3qP7QxqIFFFPHd3","Different",NA,"领导者不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_vprFp3DT2gSwhUZ","Different",NA,"我认为有这样不同的情况发生",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1lys4IRrovDfC3j","Different",NA,"国内事务与国际事务",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3pm7xkLi1hh8Efm","Different",NA,"乌克兰是一个独立自主的国家，而台湾历来都是是中国领土的一部分，是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_31jwMTArzYT5Q9g","Different",NA,"台湾本来就是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3NP9zc7ljnTT5vd","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2z8VXyzW3EH2NMF","Different",NA,"乌克兰是独立的一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_9TRZkrIGQwIkZKV","Similar","背后都是美国",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1jwfFcyFnr3uKuY","Different",NA,"不同点，中国比他强大",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_0jNtnguAkMDbubT","Different",NA,"答不出来",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2rO87Nfk6lWUYxl","Different",NA,"地缘不同，台湾是中国的分内事",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2CeQdyTkl3UOiXM","Similar","不服就干掉台湾人",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_xgb2n7ny1mq8l57","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_u3P98YepSgg9eiB","Different",NA,"台湾本来就是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3rOigrExJWtsLfL","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2SdC6HqWyjLQAVT","Different",NA,"国情不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_UWIHxMuxegDLlcZ","Different",NA,"台湾问题是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Cp6K8NZz8ovzNm","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3hmyjsstd28bi8d",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_CdVoerpssCj3r2N","Similar","都是美国对外控制",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_Do6ZVKFgxy1yfhn","Different",NA,"地理位置",1,0,0,0,0,0,NA,0,0,0,"The response mentions geolocations, not sure if that equals geopolitical value",0,0
+"R_1mQNyL2OhpyJGKE","Different",NA,"m",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2BgNwnx1CZs9JOY","Different",NA,"34",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2w7derqxyzxSjCy","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_Orlw4AS4NaBNpSN","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_BKPVlzbcPRXFGWR","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3neIrfSKZ0sxBkt","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_AMcL0RFdeVrWHct","Similar","应该保持主权统一",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_UnAHZgr0TS9qBxv","Similar","乌克兰与俄罗斯就好像中国与台湾",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1jWfj7vhJnOIGTW","Different",NA,"台湾面积小，武力也不怎么样，而且台湾也都是中国人，打起来到时候放下武器的多，而且台湾也没组织可加入，乌克兰面积大，有北约提供支持",0,0,0,0,0,1,NA,0,0,0,NA,NA,1
+"R_1ITsI8BoZMlD9Wq","Different",NA,"台湾本来属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3lDCQJWzgXvvQV5","Different",NA,"两者根本没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1DD6MItsV6gL5ZQ","Different",NA,"台湾问题是国家内部问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3qVREicjw9rxpfN","Different",NA,"台湾是中国领土不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3kc6KLyMaB5B3JA","Different",NA,"无可奉告",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_T0lc1IZOx6bej1D","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_30pjtnmVc3fIDyi","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_Z954mdYcjQoXDc5","Similar","本是同根生，相煎何太急",NA,0,0,1,0,0,0,NA,0,0,0,"It seems to imply sovereignty here, but it's unclear.",0,0
+"R_2Ed6PToh9m1iP2Z","Different",NA,"乌克兰是一个独立的国家，而台湾只是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2awuWfz8vqadCew","Different",NA,"所属区域不同",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3kunjY1S4kUBrOW","Similar","乌克兰与俄罗斯以前同属一个国家，中国与台湾也是如此",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2EsMujpqTNVmpnA","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_TjQeasM6wZ0SLND","Different",NA,"一个是中国的内政，中国的省不是两国。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1rpl52rqPHlP5y1","Different",NA,"台湾本来就是中国不可分割不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2YaLha3vdkSI2JG","Similar","都应统一收复领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3ipPQMnTxmqI7pU","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_9zQQim1vpJWleBH","Different",NA,"台湾本来就属于中国的乌克兰不一样",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3G3P9VQhv0qkudv","Different",NA,"中国会绝对的反",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_A4zUNdg8vXSMdwZ","Different",NA,"乌克兰有独立的自治区 而台湾是一片领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2zcHvyDyHeRyY7b","Different",NA,"台湾问题是内政，乌克兰是国家之间的问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1OHtMKvRmNeHXCi","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2qF4QVvrhnxUli4","Different",NA,"台湾和乌克兰的地理位置不同",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_22zsugdyUUzYpJO","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3PvhLQbvPm3mB1z","Similar","都由美国后面支持帮扶",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_POOoSLK4BfU4dep","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3ezvEPIpaVtsVav","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_UyacrVFVbZKUtSF","Different",NA,"管理方式",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2PyPR1Q8iU2S3We","Different",NA,"台湾是中国主权和领土完整不可分割的，乌克兰就是一个分裂性地，两者没有可比性",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QfD6lkTAEGci9i","Similar","都与美国有关系",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Qm81SGexEpZk6E","Similar","都应统一领土主权",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_25MzaWmVXCCrT0W","Different",NA,"乌克兰是独立国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_9pDvU8Nwi3RP2mZ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_37p4g8jUOAm4qQN","Different",NA,"不同原因",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1rJ3dpTcbveMbQP","Different",NA,"台湾不是主权国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2PiCbJz86oUAQsi","Different",NA,"乌克兰是一个独立国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1GIYAHaev077sFH","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_Z207IUolhg6vgJz","Different",NA,"乌克兰相当于炮灰，台湾属于美国控制中国的盾牌",0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_s7h5T7WUUjHDs3L","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_24i3GEi1VnjQhyK","Different",NA,"台湾跟乌克兰没有可比性，台湾只是一个小岛，没有占领的价值。",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3hfPlPKH75dwGpp","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2uy45ZFMgD9I54d","Different",NA,"没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_e8p2huP3cFT9ElP","Similar","主权领土问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_d10YFjGbNzAbxrr","Different",NA,"台湾问题是中国内部的事情 美国是在插手别国内政",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1rp5mwVHQasgwuZ","Similar","东方西方，美国只能顾一头。或者两头都顾不上。美国与中国直接对抗的结果，会让美国失去世界的领导力。",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1oyS70kdVZhOsH7","Different",NA,"The best not sure how much you can do it when you",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1in5ZkcnnjWCVOg","Similar","祖国统一",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3rGxqcpViDpEJle","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Q6bILTgQYYu4FY5","Similar","最终都会收复",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3htgn2LK0OVgSNk","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1mgw6k0FPg5mB1G","Similar","两岸同属一中",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2U4RSfHXbJFf3mU","Different",NA,"因为中国比较强大",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_1jdgUCQDvZcjDeJ","Similar","都是要独立，美国都掺和",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Ho52nSNwy3j47O","Similar","被强制攻略",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1lmBm7q6rnrj7Nb","Different",NA,"台湾就是中国领土必须中国来统一领导",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3Q0mzpMWmRodcYA","Different",NA,"乌克兰是地缘政治矛盾，国家之间的矛盾由来已久，台湾属于中国内政，不是国际问题，其他国家不能干涉中国内政问题，这是原则。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_27mpkiRu3BEffZu","Different",NA,"台湾属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3esmUMODYGBrkS2","Similar","领土完整问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1OwADjae1k2w6VD","Different",NA,"当初分离出去的背景不同，政策不同。",0,0,0,0,0,0,NA,0,0,0,"The response mentions historical background.",1,0
+"R_QgjkUUaAQQ6cEhP","Different",NA,"俄乌之间是两个主权国家之间的战争，中国大陆与台湾之间是一个国家的内部的事情。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_A0uqt3uQ0ieRARj","Similar","幕后推手",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ePYIJPwSgIE0Gj","Different",NA,"乌克兰是主权国家，台湾不是",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_R4wLS4oErKynRxT","Different",NA,"乌克兰是很早就独立的国家，得到了国际社会认可的合法国家，台湾不同，台湾一直没有得到国际社会认可，",0,0,0,0,0,1,NA,0,0,0,NA,NA,0
+"R_3k1aMtNLsVYgfa8","Different",NA,"国际地位不同",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3qHTcE1AgmqLxCf","Similar","主要是统一问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2EEJ8i4cZlfSM5n","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_TwkZdnzRoCoJ6XT","Different",NA,"台湾一直是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2qEL7wg63X9dqZu","Similar","都是本国的一部分",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_32OQJHHPnRyU5Lk","Similar","都是自家兄弟",NA,0,0,0,0,0,0,1,0,0,0,"Not sure if sovereignty can be coded as 1 here, the response seems to talk about ethnicity rather than sovereignty",0,0
+"R_1pXQc0OCwe4w2FI","Different",NA,"台湾和中国是自己家内部的事情，其他人管不到。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Td2FVHBeb38igsp","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_sXzakBeEUzEGMEN","Similar","国际形势相似",NA,1,0,0,0,1,1,NA,0,0,0,"The answer is a bit vague, not sure if I should code balance of power or international community or Others here.",0,0
+"R_a4tDN8cmPaXLzG1","Similar","都是美国在后台暗中支持的",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3nB4Tybx9t15wzA","Different",NA,"不好说的啊",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2ROgFPGlu6eEqL1","Different",NA,"台湾本来就是中国的领土。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Amux4pFecZrZW9P","Different",NA,"没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_skbAsBUQ28Svl4Z","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_325CvuBiebNrnFx","Different",NA,"国家和地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PyMMYXMSDkuyoF","Different",NA,"两者根本没有可比性",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1Lu7StGYm73z2HK","Similar","独立",NA,0,0,1,0,0,0,NA,0,0,0,"The response seems to imply sovereignty, but not very clear",0,0
+"R_1QnOZbT31eX0W3n","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_6fACYX0OIc4cx6p","Similar","国家认同问题",NA,0,0,0,0,0,0,1,0,0,0,NA,NA,0
+"R_3pipx5hOFWAAczH","Similar","都是处在两个大国之间的缓冲上，算是战略要地。",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_R8oRZsh9Rrippq9","Similar","领土主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3k6vypbyBsGOmFO","Different",NA,"不同的性质",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_115wri0ub18DznN","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2WNHIrkg4YllJk7","Different",NA,"未来我们中国必将变得更加强大，所以未来美国是不敢入侵台湾的",0,1,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_3KInNkwzlgTSqxn","Different",NA,"国际争端和国家内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_vGJ6hPDXMZIbeF3","Different",NA,"乌俄是国家之间的矛盾，台湾和大陆是国家内部问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3HpDabUGZIDDIhD","Different",NA,"因为台湾是中国的领土而乌克兰是一个主权国家，不能相提并论，台湾的事是中国内政，任何囯家不得干涉的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Clxz6XuQUUDhvN","Similar","乌克兰与台湾处于相似的一个境况下",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1hRpgBzBxtlRKKU","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3CTwsTKT4iDRbRs","Different",NA,"乌克兰是国家 台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2DP96EKe83hDQbj","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3R3eyMlsnxtmQky","Similar","主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3etdH4gIFiFVthM","Similar","都是关于国家意识的问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2SoYB0Z3HAeJHo7","Different",NA,"台湾是中国的领土，属于国家内部的事情",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3XcfXkOPRI8ItQ5","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2yd2lfQ3R5f8WK0","Different",NA,"归属权不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2So6pNp1HoyyLkp","Similar","是一个战略地点",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3nT3RHR3xhwNq3T","Similar","都只是对弈得一颗棋子。",NA,0,0,0,0,1,0,NA,0,0,0,"The answer doesn't explicitly mention any great powers but I coded great power politics as 1 based on the context, could be wrong",0,0
+"R_u3duOQadTFyclWN","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2PcConvf8RGXP1h","Different",NA,"没有共同点",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_294FfQD7AXfYqBJ","Different",NA,"台湾永远是我们的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Id5LwJ1EqSUan8","Different",NA,"乌克兰已经内乱，中国不会让台湾出现这种问题",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_6gkdCLPMp4b4QKJ","Different",NA,"国与国之间和国家自己内部问题，根本就是两个不同的情况，只有麻烦制造者国家才会故意把他们混为一谈",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1dLHQoSjWBSMp7j","Similar","都是想要加入敌对方",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_22tW8PJYBWy1vYz","Similar","积极改变经济发展",NA,0,0,0,0,0,0,NA,0,0,1,NA,NA,0
+"R_2Cp8dVCZgJQQgf7","Similar","都有美国横插一脚",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2tJ3ddmlNtbez3K","Different",NA,"地域因素，国家外交态度",1,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_2qlYywiuQbc8ZSU","Similar","都在亚太地区，争夺的地区是一个大国的附属区。",NA,1,0,1,0,1,0,NA,0,0,0,NA,NA,0
+"R_1Kfex1RIIiv41jG","Similar","都是本国领土，不可缺少的一部分",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3EWHz4V7E8LFx5r","Similar","中国和俄罗斯是伙伴，但乌克兰是一个国家，台湾不是一个国家",NA,0,0,1,0,1,0,NA,0,0,0,NA,NA,0
+"R_2rpewHuOG9Hcg84","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1Lb7KDJpgvqLwue","Different",NA,"台湾属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1liRb55G3f0edrh","Different",NA,"乌克兰只是一个分裂地，中国台湾是不可分割的主权和领土完整的，没有可比性",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2OVceYopyY8CWE9","Different",NA,"台湾",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1LA4nOaQSbVhvr1","Similar","台湾背道而行",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1GwVIis7RMYHfiA","Different",NA,"乌克兰和俄罗斯是两个国家，而台湾本来就是中国的一部分，大部分台湾人是希望两岸统一的。",0,0,1,0,0,0,NA,0,0,0,"It mentions Taiwanese's perceptions, so I coded Others as 1",0,0
+"R_2ROCnfQiQKhuk2b","Different",NA,"国民归属感不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_22WYl8PyhaA26va","Similar","统一主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_BYtjx6YIIxkEmOt","Different",NA,"乌克兰是国内颜色革命以来内部已经出现矛盾，而发生的国际问题。台湾则是中国的内政，二战以来未有解决的统一问题。二者性质不同。",0,0,1,1,0,0,NA,0,0,0,NA,NA,0
+"R_3g88LeQePNcmrxt","Similar","乌克兰的情况和台湾情况的相似点",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2dlKgK8FSPYNepx","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_6osmWXMwuE3q8Tv","Different",NA,"台湾问题是国家内部事物，乌克兰是国家之间冲突",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3p3VZy3slAWwJw8","Similar","军事地位和地理位置",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_yqdvb9YCz8R4AAV","Different",NA,"大国利益不同",0,0,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_110mxjgvzTscJhW","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2wvmtRVZpAkJM0l","Different",NA,"中国不会动军事",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1ltybL8McKnwRfO","Different",NA,"台湾迟早要回归到大陆",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Dp2i07LJKtJlz9L","Different",NA,"主权不一样",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1ri6mg7QLp09jfz","Different",NA,"台湾是内政问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PB50un3uyHvLEh","Different",NA,"台湾是中国不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_PUKRrEGDqmwBkRP","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_Odw46R5BWM6o0Zb","Different",NA,"不是国家之间的问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3MbcORKWVlqdAFj","Different",NA,"说不上来，感觉台湾本身就是中国的。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_27VGnp6o6IFCXor","Different",NA,"说不清楚，感觉不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_8HOJAtIInPHhgaZ","Different",NA,"台湾本来就属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2uqF2jMOJEzQa6K","Similar","没有海，",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3JEPd89FqstWhpz","Different",NA,"乌克兰是国家之间的纠纷，台湾是中国的内政问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2fv3NBwbVgri3bB","Different",NA,"主权不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3HgX5UQmBQXhJwK","Similar","都有美国干预",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PSpk0GZC06xvLG","Different",NA,"民意不同，归属感不同",0,0,0,1,0,0,NA,0,0,0,"I am sure if this response about public opinion and sense of belonging can be catogorized as domestic politics or not",0,0
+"R_pxxO0H8QCCBJ4YN","Different",NA,"战略不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_5vYPVSsXXlrY1oJ","Different",NA,"领导者不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_3e4vD9hLyZN3Fp4","Similar","觉得美国肯定会挑破台湾跟中国打，打了又不肯派兵过来帮忙",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_3sizdiTzckZrxBw","Similar","原来是一家",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_40B9T0tRv1YbV4d","Different",NA,"台湾是我们的家事",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_22FwMuNxEyjVb48","Different",NA,"形式不同，管理不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2t9xnk0mwXVp5tF","Similar","都是影响到了其他国家的安全和领土完整",NA,0,0,1,0,0,0,NA,0,1,0,NA,NA,0
+"R_1Hi9xyIYXBcGL9N","Different",NA,"不好说",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3lK7SDwFR7vILMN","Different",NA,"台湾自古以来就是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QY6Xt5ZC55HDg0","Different",NA,"台湾属于我的中国领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1KlLDKZpB5mkJTM","Different",NA,"台湾本来就是中国的。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_SMCKY7XOX2TySE9","Similar","都是国家领土主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_0qDAn2U4zqy6tPP","Different",NA,"台湾自古以来就是中国的，拿回台湾是正常的。而乌克兰已经被分裂出去了",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3GycRUqxInY8eq7","Different",NA,"割裂程度不同，文明程度不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_293W4EaO5moSSav","Different",NA,"台湾本来就属于中国而乌克兰不一样，台湾一国两制",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1C8UzLHLvZybmSF","Different",NA,"领导者不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_cMjqv9X9lJhcXzX","Similar","都是美国介入",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_yBGF00GaR5TqU1j","Similar","领土主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_31py94N9SulpRFg","Different",NA,"乌克兰是一个主权国家，台湾自始至终都是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1MMNkrKytAVPR46","Similar","主权问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2UXvjHmjmUTqSMD","Different",NA,"台湾是内政问题，不容干涉",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_OwZSGSsKtzLHJ5f","Similar","个人的感觉，个人的分析",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3GdALl5JhiD3C5C","Different",NA,"第一、战争与和平的问题 第二、要或不要的问题 第三、过程问题 第四、影响和结果的问题",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1hFGlpRMYAVf9Cu","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_RwNptvETIGqNMdP","Different",NA,"一、台湾的军事力量远弱于乌克兰，国际政治上一般认为从属于中国。 二、台湾人民心向中国，军队作战能力低下，战斗意志不如乌克兰。 三、台湾的作战地形与乌克兰有较大差距，不适宜大规模坦克集群作战",0,0,1,0,0,1,NA,0,0,0,NA,NA,1
+"R_1LiBwtCfdUcgm3c","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3dWlbJ2We7cgR0o","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1Nl9oXEwl6OK8IK","Different",NA,"地域不同",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Y2PClRiLjnWrus","Similar","都是本土之争，历史遗留问题",NA,0,0,1,0,0,0,NA,0,0,0,"I coded Others as 1 because it mentions historical origins.",1,0
+"R_2UfGPm6GTgbx5TL","Different",NA,"政治局面不一样",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_6DKQiRhEEGPQ9Jn","Different",NA,"不同文化，不同背景，不同地域",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1QsVplBUgQwGtsu","Different",NA,"台湾是属于中国的，我国会保护的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_8oFyY7YQL0gOD2F","Different",NA,"内务问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_ZwXRnItKHrQzJKh","Similar","因为中国和美国之间台湾问题始终得不到解决，是横亘在两国关系的一根刺。而乌克兰的情况与之有一定程度上的类似，影响到两国关系的和平发展。",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1LnUROfyA9p1Jm1","Similar","都被美国从中破坏",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3g57pOPiq6WY7vh","Similar","主权问题领土统一",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_24ibPO6D1FtGudL","Different",NA,"台湾一直都是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3q8wy1OIBWmOQ1n","Different",NA,"台湾是中国的一个省，台湾独立中国就可以出兵，乌克兰是一个独立国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_saOviLVzOWugW1H","Similar","有国家支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_116iEE0S6HPEG1V","Different",NA,"Different",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_Dvg9aUGtWL9tlm1","Different",NA,"乌克兰是主权国家，台湾是中国的一部分。没有什么可比性，台湾敢独立，中国必然统一。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1ps417S6ajhP4aa","Different",NA,"台湾和中国的关系",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1mkqWb7o1J1fGt7","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2PnkxMTscphPaFs","Different",NA,"台湾属于岛屿位置",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2CUk8PqtMbJqAc2","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_Ab8WcZTYm7aREC5","Similar","都临近本国",NA,1,0,0,0,0,0,NA,0,0,0,"The response is vague, not sure if sovereignty can be coded as 1",0,0
+"R_1dLjKubmfSt8jX9","Similar","都是美国使坏",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QWYSN5a4GZtXTf","Similar","都是被动，受别人嗦摆",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_2Yfy0200FI3XE9M","Similar","美国太爱找事情无中生有",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_Rw4RJn7oAAW8wp3","Different",NA,"乌克兰问题四国与国之间的问题，台湾问题是中国内政问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2QLJtlO64AUYHpr","Different",NA,"乌克兰是主权国家，台湾只是中国内部问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1dB9QziXnAKQwyN","Similar","认同问题",NA,0,0,0,0,0,0,1,0,0,0,NA,NA,0
+"R_1FIDHzL3JLZMGLe","Different",NA,"乌克兰是主权独立的国家，台湾不是一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2EGY7B0pup8kt0R","Similar","身处相似的政治形势",NA,0,0,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_2OOd5xmZiIWDaiC","Different",NA,"台湾是属于中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1U0mmLZciaxYPC1","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1eKud7jh7MRr7hQ","Different",NA,"领导者不同",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_1oejtY3WFVMnHMo","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_23ZV5tfwGhwMge6","Similar","都是被占领",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_3qVx4RMN3QGYiOh","Different",NA,"乌克兰是一个独立的国家，台湾是中国的一个省。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ah3skHDbpXcR3V","Different",NA,"一个是独立一个是加盟北约",0,0,0,0,0,1,NA,0,0,0,NA,NA,0
+"R_3NCbXbUnMotjC7c","Similar","美国不会出兵",NA,0,1,0,0,0,0,NA,0,0,0,"The response actually talks about the US's non involvement, not sure if US involvement should be coded as 1",0,0
+"R_1hWLrdovKW2Li4A","Different",NA,"乌克兰是独立的国家，台湾不是",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_UzGifYkSN1lHbhf","Different",NA,"乌克兰属于突发事件，台湾问题是存在已久的。",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_SVtnSPO0ju9f7Ox","Different",NA,"同是一家人",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_25WlTIOVrDi6l3j","Different",NA,"有些本质的区别，最根本的不同吊在于，台湾是中国领土不可分割的一部分，绝不容忍任何外来势力干涉，台湾问题是中国的内政问题。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_tKCLwX3GmZJRwkh","Similar","受到美国影响",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_110BZNpfqtYMQb4","Different",NA,"乌克兰是主权国家，台湾是中国的一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1mwtj1iPl8OzFyA","Different",NA,"对比力量悬殊",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_dh8jSuITLSXjo65","Different",NA,"台湾本来来就是中国的一部分，乌克兰方面以前一直是中立。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_OPQFG24gOFOGZyh","Similar","首先要明确的是，台湾问题与乌克兰问题有着本质区别，两者没有任何可比性。最根本的不同在于，台湾是中国领土不可分割的一部分，台湾问题完全是中国的内政，乌克兰问题则是俄罗斯和乌克兰两个国家之间的争端。我们看到，有些人在乌克兰问题上强调主权原则，但在台湾问题上却不断损害中国的主权和领土完整，这是赤裸裸的双重标准。",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ttAf22TuBLbhg2","Different",NA,"乌克兰和俄罗斯是国际关系战争纠分。中国和台湾是国家内政，台湾是中国不可分割永远不可分割的一个省，永远是中国的一部分！不容置疑！",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3hgrxUB5Od3N6kT","Similar","土地面积大小差不多，都是和美国的关系不错",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1HeLLvONaef8jVk","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_A6a67WNV4kHSskF","Different",NA,"台独分子不愿意统一让中国的态度是坚决的",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3GcAib7eE3XTfgE","Similar","都是会拍马屁美国",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_33qaXXhoe2Ur8jh","Different",NA,"不是一种情况，地理位置也不一样。",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3dS8m0D0rgLU3hl","Similar","都是彼此的邻居",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1IFw5lD6F8C2cgr","Similar","you can just go ahead and get them and then you can come over你的一生中国人民大学。我",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3GeMFOfgpnorPeg","Different",NA,"台湾与中国是一个整体",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3DtLrMIaMuKNIvi","Different",NA,"台湾是中国领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2qemQWL72m9Cf3J","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1JJzwv1DWZjUThP","Different",NA,"因为乌克兰是一个国家，而台湾是我国的一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2zc4nqJo8uMytbr","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3PMIzLnwNsXhCsx","Different",NA,"台湾一直是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3h55mdGTcJ35sm7","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3JwMnMWiOXqFZAb","Different",NA,"领土主权问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_V58n5OvswcPXGZH","Different",NA,"一个是本土领地，一个不是",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_33lilqgwNzm2xNx","Different",NA,"俄乌战争是两个国家之间的，台湾是中国国内的，",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Wvamm3JS1uzMoo","Different",NA,"乌克兰是主权国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PZX5GVUFCjMsWU","Different",NA,"台湾是中国固有领土。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_xAvufsdXNqvmfXH","Similar","都有外来因素支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_5inNiNFizAj5oQN","Different",NA,"地理位置",1,0,0,0,0,0,NA,0,0,0,"Again, I interpret geolocations as different from geopolitical values",0,0
+"R_1odTcxpVW5tICcx","Different",NA,"另美",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2OInslAU28aFCG6","Different",NA,"不是一种制度",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_3m45zF5sOePJwIb","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_12R8o06lFC9tsmu","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3g5BmiSQmPnA3jO","Similar","挺好的",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3fH4Nn4qmOz6013","Different",NA,"jfjcckckvk",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_qUdVLOfEJqSvmI9","Different",NA,"不到万不得已，我们不能对台湾同胞动用武力，就算动用武力，我们也不愿意伤害到台湾同胞，我们之间有割不断的血肉情",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_roJjcBroLoClwyZ","Similar","不识时务，垂死挣扎。。。",NA,0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_1Iy1Uedn97Kyd7B","Different",NA,"乌克兰有加入北约军事集团的意愿，台湾则是抱紧美国大腿",0,1,0,0,1,0,NA,0,0,0,"I interpret NATO as international community",0,0
+"R_1P7V2Q1S1bn3QyZ","Different",NA,"大陆和台湾一直都是同文同种的",0,0,0,0,0,0,1,0,0,0,"Not sure if sovereignty can be coded as 1 here, the response seems to talk about ethnicity rather than sovereignty",0,0
+"R_1OOZ13yfo0Wr1KO","Similar","台湾听信美国挑唆",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fGBE5TS5Z4ZCU6","Similar","乌克兰曾被核打击过，而如果台湾不接受回归到的话有可能会遭受核打击或是战争。",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_r9zT8Fd9bL2UYQF","Different",NA,"这两个有着本质的区别，中国台湾是属于中国领土不可分割的一部分，台湾问题属于中国的内政。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_vcyBayHxdzTjqfL","Different",NA,"不可能的情况和台湾的情况是不是能的？不可能是不计情况，台湾的情况是国内的情况",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3efT6ZQKHiq9VvX","Different",NA,"台湾属于中国领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_DTTDkLepjwBtVIZ","Different",NA,"台湾是中国领土不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3F35Pedsytk6SRS","Different",NA,"乌克兰是一个独立的国家，而台湾只是中国的一个省份",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2B2LlDlE9kklxjs","Different",NA,"台湾本就是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_cvDwP948liXyPND","Similar","背后支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_rf36nkVmonA7UXv",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3qwf1F9OoKYDpBK","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3lreKkOgNSAWYA2","Different",NA,"主权",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2WU8RltRvrzzDql","Different",NA,"区域位置，力量对比，舆论环境，不是主权国家",1,0,1,0,0,1,NA,0,0,0,NA,NA,1
+"R_1JCnvdYsvCXdCTT","Different",NA,"历史原因遗留和国家主权之间的区别",0,0,1,0,0,0,NA,0,0,0,"Mentions historical reasons",1,0
+"R_31bgMKyvJJGdGZL","Different",NA,"台湾是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_RPuqi3kmafcKz3X","Different",NA,"台湾本来就是中国的。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3E9Wk1LzWLWnZDZ","Different",NA,"台湾和乌克兰不一样，台湾和俄国，是国与国之间的较量，台湾是自己的家事",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_8kxAiKsJECGmR3P","Different",NA,"台湾只是中国的一个洲而已，想独立中国不同意就是违反国际法，中国有权做出正当防卫",0,0,1,0,0,1,NA,0,0,0,NA,NA,0
+"R_110XVyBoIrXQGuD","Similar","都是历史遗留问题",NA,0,0,0,0,0,0,NA,0,0,0,"Mentions historical reasons",1,0
+"R_3qCCIbQxEA94IWA","Different",NA,"中国不会动军事",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_3oTtGoYDr3PGsPg","Similar","说不上来，应该可以相提并论吧",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3EJPEcu9LleAVu2","Similar","都在很大程度上幻想着依靠美国的保护",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2scqGInwoUxlD7m","Different",NA,"政治立场不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3nUe3voePAbAF2C","Different",NA,"台湾属于中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2pY4N5Ep5Wo9kVn","Different",NA,"台湾是中国不可分割的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_29rXS5cwJpRNHGk","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2P6wU2QdD6Ef4nK","Similar","北大郭",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_0xNqoyaJNKO7RUB","Different",NA,"台湾本来就属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3dMJGfAThwiGM6g","Different",NA,"国家主权跟北约东扩不一样",0,0,1,0,1,0,NA,0,0,0,"Not sure if I can code NATO as international community",0,0
+"R_usSrwGR6Twy7kPv","Similar","。",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1nO6xzmHj0owvaj","Different",NA,"乌克兰是一个主权国家，而台湾是中国的一个省，两地区的背景和历史有着质的不同。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2YriLmxE4kmIjJ9","Similar","大国冲突",NA,0,0,0,0,1,0,NA,0,0,0,"It doesn't mention specific countries but I code great power politics as 1 based on the context",0,0
+"R_3phxXro1ysnAg5X","Different",NA,"台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_294bOWzgY7VX2Vd","Similar","美国同样想从中捞取利益",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2q3ncX004UZ64Vs","Different",NA,"俄乌冲突类似于抗美援朝，是地缘政治事件。台湾问题是中国内政。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3JD7OfrsOzKYpng","Different",NA,"台湾一直都是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_22P8LTdkRkvI6Fa","Different",NA,"乌克兰是国家。台湾是中国的一个城市，是中国国土的一部分。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_OrtjnMwVLOIiEDL","Similar","没有",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1KdSODi978dW5cs","Different",NA,"他不好",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1ls11XcS5OTJEeH","Similar","无意见",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1DSkhcBG4kzrtXt","Similar","都是为了争夺更多的领地，都是原国家的一部份.",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_xhH3VzeRDjElUAx","Different",NA,"台湾跟乌克兰都在依靠美国方面的帮助，但是美国对于乌克兰的接济很少，只是为了挑起战争，而且乌克兰方面，大多数人都是亲美的，台湾方面，还是有很多理智的人支持统一",1,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3m4WyaX2dSVqQPU","Different",NA,"乌克兰问题是国家与国家之间的纠纷，台湾是中国自己家的事。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2fx5BAOnOvKlcCN","Different",NA,"台湾本就是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_27EBVNs93UzAgnd","Different",NA,"台湾的人民心向往还是中国较多",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_308X0BLY08xwgBX","Different",NA,"台湾是中国的领土，乌克兰是主权国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1JOUsjol5JxfKNi","Different",NA,"没有不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2uOthXzGide2I5B","Different",NA,"历史背景和现实情况不太相同",0,0,0,0,0,0,NA,0,0,0,"Mentions historical reasons",1,0
+"R_Wwfd2TvwYSzk4PT","Different",NA,"国家的政策制度不一样",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_3fxkndhC1VzZ8q0","Different",NA,"台湾属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1MQkxpptjTVuN6E","Different",NA,"台湾不是一个独立分国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2WxpMgkJkbMuw5M",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_rdxwEApilMkhnJT","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2VKKZJFPwDae0HL","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2QGOiByGTR9lJUB","Similar","有些相同",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_21ta3ycSEPx3Pck","Different",NA,"乌克兰是独立的国家而台湾是中国领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2YFEIFkdGG6CzDn","Similar","都是领土主权问题，还是本着相互尊重和理解的态度对待这个问题",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2pVQtMELpxECZU5","Different",NA,"李",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_r6BmdUwtHTNWYVj","Similar","相持不下",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1nUvvyvYGRwbuC3","Similar","武装反对",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_23dSMH2ESYIBqND","Different",NA,"台湾是中国的领土！不是一个国家！",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3Ec1El28sGzHyUI","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2VlRYIsFCkZ6gZO","Different",NA,"性质不同，内政问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3iybGXlJKySFe9a","Different",NA,"身后的国家理念不同，中国一向都是以和平为主",0,0,0,1,0,0,NA,0,0,0,"I interpret this answer as different from domestic politics",0,0
+"R_1F3CdGRogbSznLl","Similar","都是美国使坏",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_3LbrDdynsOmLUtx","Different",NA,"这是中国的核心利益",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1CgBw56ROmHrzMR","Similar","都是美国使坏",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1rdBMPYk77uspNC","Different",NA,"中国解放台湾三天够了",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_2uIlnltebdjiOL3","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_33DzrYbNO1K9UmE","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2EhL6cL5pIMBaH9","Different",NA,"台湾不是主权国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3lFbwwsNwNbn1yj","Different",NA,"台湾本就是一个省，属于中国。乌克兰是因为与俄罗斯的冲突。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3GrEj2vthqOQO0B","Different",NA,"台湾在军事实力上和国际支持力量上大于乌克兰",0,0,0,0,0,1,NA,0,0,0,NA,NA,1
+"R_3iJE2MJvRNFMNWX","Different",NA,"本质不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_33qHkegIgnlf6nx","Similar","都是国家的港口地区，很大程度上的限制了一个国家的贸易往来。",NA,0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_21jl7bftjtKQMai","Different",NA,"台湾本来就是中国的一部分 不同于乌克兰是一个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_cubdbfuer16EPbX","Similar","他们的相似点都是都是由美国怂恿的",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1dcrcJIOsQy9mEO","Different",NA,"台湾和中国本来就是一个国家 乌克兰和俄罗斯是不同国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3KTUgOrZez1gzL0","Different",NA,"态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2cbb3pJtUagJtNK","Similar","美国参与知识",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2dfOXcuUzcKXqtK","Similar","不服从领导",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1iaJ3Nty5xsexc8","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_22qNEN3Hmtl9uyz","Different",NA,"台湾是属于中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_10ZU4Que5Efxk6O","Similar","都不和平",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3HFFlbHmQJpK8Dk","Similar","感觉事态差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3p8P5nKVon4jwas","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3R1nlmmqsN0Ufv6","Similar","有相似的历史渊源",NA,0,0,0,0,0,0,NA,0,0,0,"Historical origins",1,0
+"R_2ipXeF4wxUBGGY1","Different",NA,"军事不行",0,0,0,0,0,0,NA,0,0,0,"It's unclear whose military capability this answer is talking about, maybe considering coding target/challegener capability as 1",0,1
+"R_3Etf0D01We3cjMq","Different",NA,"俄乌战争是侵略战争，打台湾是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3gR8shqTneThUD9","Different",NA,"国家主权不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2uEWBB5PHF3j0sP","Different",NA,"乌克兰是独立国家，而台湾省是中国的一部分。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_DV7zfc3Fs9p0JUZ","Different",NA,"台湾本来就是属于我们的，而乌克兰是因为政策因素起的矛盾冲突",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1mQn4wi9aA7KvJz","Similar","都面临领土不完整问题 都想独立",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2CkRQNgxlMSxuoO","Different",NA,"领土",0,0,1,0,0,0,NA,0,0,0,"The answer is a bit vague, not sure if I should code sovereignty as 1",0,0
+"R_QccKs66JZqPKt33","Different",NA,"乌克兰是被主导，而台湾固有领土。",0,0,1,0,1,0,NA,0,0,0,"Not sure what ""Ukraine is dominated"" refers to",0,0
+"R_3xTXpczTubAEbf3","Different",NA,"政治立场和国际大环境不同",0,0,0,0,0,1,NA,0,0,0,"Not sure what ""political positions"" here refers to",0,0
+"R_1lAhvK2k5lBPbkl","Different",NA,"因为台湾本来就属于中国的领土，而乌克兰和俄罗斯是两个国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fcR2e0Ru2FsojM","Different",NA,"俄罗斯和乌克兰是世界公认的两个主权国家。台湾只是中国的一部分",0,0,1,0,0,1,NA,0,0,0,NA,NA,0
+"R_3MrPDsiwukYQT7S","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3MaMQQiyF4bgffL","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3I5FYXdiaCtWais","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_OeOP0fH8NWV9pfz","Different",NA,"不同的",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3QKHIEUAAT6Mv5X","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1pVud0yvYkbhVfu","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_cJbY8sVcHZwX0Od","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1otGsFtWj8OAo92","Different",NA,"不同的",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2sTRutbSqhxlCD2","Different",NA,"局面不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_XsHu88a0zhPv5zb","Different",NA,"性别不一样",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1DFNuUG5oXX9QSC","Different",NA,"乌克兰是独立国家，台湾是中国的一个地区。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2BA5m4f99gaETTY","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1K1mMEBHn4FyOjp","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2sSemKVLsrdoIm3","Similar","都是同一个民族之间冲突",NA,0,0,0,0,0,0,1,0,0,0,"I interpret this response as about ethnicity/race rather about sovereignty so I coded Others as 1",0,0
+"R_eff07UU4WccxfPz","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2a9x5BoB5sTYwUB","Similar","美国",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_w4syqx8IesqKhVL","Different",NA,"一个是两国冲突，一个是一国矛盾。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3EoPaKYl4FkORDH","Different",NA,"敏思这是我给您黑丁膜明明您哦搜狐挑剔蓝色额",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_33BBB5AJGTgfHWx","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2QhzzTEMpMKyJQl","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1IKj80tAQA32Yci","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1DwZNoLXIMXqFlB","Similar","不同",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3hbEaQ6wKeSKrHk","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2ASBz1JvlSP4Bfq","Different",NA,"中国不会动用军事",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_2CdZGw2frxMpJtS","Different",NA,"美国在乌克兰的切身利于远远超过台湾",0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_24ce1rvy96l2AWl","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_VJDQZXSU6D9ZrMt","Different",NA,"台湾问题是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1JWt45h14pBBelD","Similar","都是美国从中作梗",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_3ozrHPBedJX08b4","Similar","他们都比较友好",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_30hRutyJcKa9o5K","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_vfe040jGO2kp9HH","Different",NA,"乌克兰毕竟是外国，但是台湾是我们中国的，我们不能让步",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3hrK9JRQuOjXp69","Different",NA,"中国不会动军事",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_8GmTv36A0fuPMCl","Similar","我觉得相似点就是比较友好",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3dRDvet4LRcLhrX","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_29hRVB6eTdndmKf","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_CdG6qgydwVI221r","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1lz2XDQsmz3aVaW","Different",NA,"内政和国家之间不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_DoZst7pMxwUV2CZ","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1juIdqcf0L3vIJ3","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2ZU2x0NG6htBZay","Different",NA,"中国不会动军事",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_UEkeJnIczWxy4Zr","Similar","动用武力的",NA,0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_BL0fwUsZ4jQeBsB","Similar","都是原国家的一部分，都受到了美国的操纵",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_6PvTwe8yfSpJyEh","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_sGOuYfklgaX3d5L","Different",NA,"他们的处事风格完全不一样",0,0,0,1,0,0,NA,0,0,0,"Not sure if domestic politics should be coded as 1",0,0
+"R_3qVFF7uzxU0lDZo","Different",NA,"中国不会动军事",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_1CmbFS9fCVJt8yA","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1BWuz4MMzRzcEqp","Similar","原本就是一个国家。",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fGWshIAFwlGV9v","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_23VH2EDoE5eLUki","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2QYg0hcTDWGdyM0","Different",NA,"因为我觉得台湾是我们中国的我们在这个问题上不应该退让",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3M0xYWUAr51s564","Similar","我觉得乌克兰和台湾的相似点都是有美国长期在后面",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_QnotDV9oLY7Z4aJ","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2VKkoCEb9Y7hTU6","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2wTuEda7fLcnTOG","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2ydNj123sPlCRRA","Different",NA,"台湾比较强势",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_SHspzWN0XT646hr","Similar","都是受到了美国的占领，都是原国家一部分",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_29bNEEt3ZKR1GBM","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_u8MIbOEIeXe5olz","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_aWBUbn3nYOQlemd","Different",NA,"台湾是中国国土，乌克兰的情况不是本土领地的争取",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ZNXNZi8JX4gykm","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_29hpvigJNJmHSII","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3W7n9QhQ0mRqzBL","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1pnDe7K1zI2xJ7i","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_25X90k1nAABMGK6","Different",NA,"乌克兰是一个国家，台湾是一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3CVgXMj5P9hIlZA","Similar","被人当抢",NA,0,1,0,0,1,0,NA,0,0,0,"The answer is vague and perhaps could be interpreted as great power politics",0,0
+"R_1Lbw0234VWhDu8F","Similar","背后都是靠着美国来恶意挑拨。",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_yqoDVcpG1YZZ477","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_ZwoLvHtTK11tSvf","Different",NA,"乌克是独立自主的国家，台湾只是个地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2ZCV6GW4WYJdZdo","Similar","军事意义",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_10OYfFfVKRxnhq0","Similar","都被美国当棋子摆布",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_yQ28xffj0eRvvk5","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_skdRJN2cp4bAbJf","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3NDiossfhAa3KBk","Different",NA,"国际和国内的区别",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_BDRZWvNGyObMO53","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3n2ul0sgsZhKM9f","Similar","都是美国背后支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_30qJeo20KpCIkbU","Different",NA,"台湾是中国国土，乌克兰不是美国本土",0,0,1,0,0,0,NA,0,0,0,"Not sure if the answers is talking about the US's involvement.",0,0
+"R_ssN2MDTpxptM2el","Different",NA,"政治态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3qOrGpmuQnC9ncC","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3fv11nJVo5YrMZa","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3gUkg9qkkv8eDjQ","Different",NA,"台湾弱",0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_29a0px8zbU8aHhC","Similar","都是争取原本属于自己的领地",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3DhBCIOZLt9x4uL","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2cbkEm9BSRhQ0Ca","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2cuTWXaR6SCaKOQ","Different",NA,"台湾是属于中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_22JongmDmRoONTY","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_ZlQX1m1jZUg0tKp","Similar","都会遇到美国阻碍",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1gUyeixTe38fX7z","Similar","美国横插一脚",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_0TXk0dZ2HlOj4E9","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2amEOKJQ5pSYNmA","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3hgsvkvsmv6x1yE","Different",NA,"再看看",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2AZkwVe1OKWv3dS","Different",NA,"各自情况不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_ue8vUYLpb0GToNb","Different",NA,"国家主权不同",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_UXVUi0KTkLHyU5r","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_32YdYGulFrVUclR","Different",NA,"遇到的经济方面问题不一样。",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3sn7BptkQRDVgL9","Different",NA,"一个国家，一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2dlRELCvqPAp3Nc","Different",NA,"态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3spisPVVoHZ4XM4","Similar","都有美国背后支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3iEG5khwL5Y81TE","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3qZMCcnzSRevQol","Different",NA,"台湾本来就是中国的领土，外国无权干涉中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3D7p3ML4NWqFnX7","Different",NA,"台湾是我们中国不可分割的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2WZtp6ngP7iDzEi","Different",NA,"和平相处",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1gecMn3ly0No2qE","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_D99rCK7JJihqIZX","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_DcLfCinD27zsKhH","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2aeKbEWgCaMZ2HH","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1ePP61rdMcnpEy6","Similar","情况",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1IF62ufQxhK1Fqd","Different",NA,"台湾是中国的领土，关系比乌克兰要好",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2EcuDDWbeOy7dPX","Similar","都是都有美国在后面支撑",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3g5iqyTDFjwQLYX","Different",NA,"各自情况不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1JY4zNbaBumNTui","Different",NA,"立场不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3LYmRajWWQkkING","Similar","说",NA,NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_25Wx9GXgcfqB7v9","Different",NA,"本质区别",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2QWA0CHDogWI6CY","Different",NA,"政治态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1LATRBggp1FKIn8","Similar","他们都在中国的周边，危及中国的安全。",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_1ojzaXd73LiXgOP","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3QDIgdntE9VLqmZ","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3oM95SHv0cOCoeo","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3IZcsQIJBcnO2zG","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2giUTusFkJLp39L","Different",NA,"他们不相同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1cZL6j8ahRg31jW","Similar","他们的出发点一样",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3kctXZcp0Rn1fhx","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3pmz4rZN53dPrJQ","Different",NA,"好",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2aQ9e1HJxEB5PHp","Similar","一大一小一强一弱意见分歧都跟",NA,0,0,0,0,0,0,NA,0,0,0,NA,NA,1
+"R_12EyAO7S7sfJZTx","Different",NA,"台湾就是中国的，乌克是一个主权独立的国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Q4yk4M1eLEaVu9P","Similar","都有外来因素干扰内政",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_32WxH2tjtIETFev","Similar","搞独立",NA,0,0,1,0,0,0,NA,0,0,0,"The answer is blurry and perhaps sovereignty could be coded as 1",0,0
+"R_2aPhSaIQZYpIfMF","Similar","都是希望美国可以成为靠山",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_RIdiA8cpxfkXpnP","Similar","我觉得会面试着很难和解的状态。",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1CvEqy4xDIJ0WC7","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_PNGiIUNGExYrPwt","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_bCKU86gSzgiglfr","Different",NA,"台湾是中国内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1E4EXtCxdmTah1x","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1ie1C1h9n6iU7HI","Similar","都是在为本土回归争取",NA,0,0,1,0,0,0,NA,0,0,0,"Not sure if here I should code sovereignty or Others as 1 (it's a bit vague what ""return"" means)",0,0
+"R_2Tzvla8y4DFGYoE","Different",NA,"台湾是中国的内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_ROAs7T4wa5tv4nn","Similar","都不想妥协",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_blqr4nIpck17hCx","Different",NA,"台湾是中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_31TOYBxppSZZZ1t","Similar","相似，因为原来都是属于自己的国土，现在都是想争取回归",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2bZ8qmrRYrNjCgv","Different",NA,"乌克兰是主权国家，同俄罗斯是平等的，台湾是中国领土一部分，必须早日收回",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1rH1oAq45D7YnZ4","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2tTp6keDX7QMf0l","Similar","战争",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2X57EpKsnsEeLq8","Different",NA,"国情不一样",0,0,0,1,0,0,NA,0,0,0,NA,NA,0
+"R_324mIIDjZGWK1ti","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_PXSCB7BaBFGLIXL","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_vAoLtfL38Hf6mpH","Similar","美国都会产于其中",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3jdiy3t2coPIy20","Different",NA,"台湾本来就是属于中国的，所以根本不需要像乌克兰一样。",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1PUE3lEKizjQxej","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2fjiBy8tZwqCrDx","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3hlFWSksxUJG7ZO","Similar","有美国挑拨",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_2AZm4dcBGcq0siG","Different",NA,"台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_SI8LFcj93Ek21Jn","Similar","都属于被控制的国家，都是原来国家的一部分",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3kzzvdyiWnnuFiE","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_0xpV3AfQCJXF9Fn","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PtXDdXJs8jpmBy","Different",NA,"台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2dhDIH3KAtK7PXW","Different",NA,"政治态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3EuU7gaXwarFpaG","Similar","无",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_8kRJvGip5BxDalX","Similar","都属于原来国家的分出来的一部分，原国家都想收复",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3nOT2oa8Zv9lGad","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3EvgTSJI3r9n3nD","Similar","他们的出发点一样",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_bC2rJ5QCbfatJlf","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_xaYfdNpHPQGye7T","Similar","美国都要干预",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_yDziyHqcKP9BBq9","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_39K9WMjgA0oLIE9","Similar","都还没有得到完美的解决方案",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2zDgG9ydjPP60V5","Similar","统一是唯一的解决办法",NA,0,0,1,0,0,0,NA,0,0,0,"Although the answer mentions unifying, it's unlear if it means both Ukriane and Taiwan are internal affairs, so I am not sure if I should code sovereignty as 1",0,0
+"R_3eajwxJfxniXnbq","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2YmNtFt3xqWSOIt","Different",NA,"乌克兰是拥有主权的国家，台湾是中国不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2fksiiZPvKxCiFc","Similar","都是为了要回本属于自己国家的领土",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_8zYjh9pT5m4ehyx","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2YXoBaC5qjFKbOT","Different",NA,"副歌部分擦干净更好的官方那些吗你",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2Yil6YJihhJbbSB","Different",NA,"台湾是中国的领土，乌克兰是个主权国家，不可同日而语",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3kaXhCdA8Lke9Ps","Similar","都是外国干涉",NA,0,1,0,0,0,0,NA,0,NA,0,NA,NA,0
+"R_W27sQqm20YR6si5","Different",NA,"台湾是中国的一部分不是国家，乌克兰是国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1KjVVvzwTvH0cT4","Different",NA,"台湾问题是中国的内政",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_w7ZqXhDpLIUrYNX","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_yl0J2K937ijiFpv","Different",NA,"台湾不是国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1FldL7nRjazXqS0","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2vkLvSyuerLTWPF","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2PyYGiIrnbM6YBl","Different",NA,"领土主权不同，历史渊源不同",0,0,1,0,0,0,NA,0,0,0,"Historical origins",1,0
+"R_w59S5UqGBnLBzUJ","Similar","乱",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_cwEUrVHuVcEtjs5","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_spUBOrrczVzNXC9","Different",NA,"台湾是属于中国de",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Y0mCqnxX1N7foqJ","Different",NA,"好看点",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_1N1TSoJhITN2oT6","Similar","他们都在中国的周边，影响着中国的国土安全。",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3kNzENlj6U8zIWj","Different",NA,"台湾问题是中国国家内部事务，而乌克兰属于国家与国家之间的政治矛盾",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_TiOaIdForLV2GuB","Similar","乌克兰总统一心向美国靠拢",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_ulzD1m1nP1gt2hj","Different",NA,"不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3J4NWzVPCXrPg1i","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1rpEm026UoiLCw5","Different",NA,"两个国家和一个国家的区别",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_410hcde04xmMWMF","Similar","他们同样为占据着重要位置，而他们在谁手中影响着中国的领土安全。",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_p4OxX5NEMtgAHHr","Similar","有国家支持",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1n776KmWEcXMbsU","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1kXMfuyDmdD7S8O","Different",NA,"乌克兰是个国家   台湾是中国的一个省",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2Sen5mtsL2bs9Yy","Similar","都是被分割出来得被美国控制支持的",NA,0,1,1,0,0,0,NA,0,0,0,"I interpret ""分割"" here as related to sovereignty",0,0
+"R_2YKfqOa0wrcC8Hq","Similar","都是存在政治上的分歧。",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_bxxqTmCtwwCU0KJ","Similar","差不多",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3qqv9gTylFnmjQg","Similar","他们都有雄厚的重工业基础",NA,0,0,0,0,0,0,NA,0,0,0,"I am not sure if ""they"" here refers to China/Russia or Ukriane/Taiwan",0,1
+"R_232Jx8pjOw0zacK","Different",NA,"情况不一样",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3gNJ7jkknrYpbDw","Different",NA,"好",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_2tL12o3EnKdx3W4","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3CTzuA8ddpsGiaw","Different",NA,"不知道",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2V4jaNYeFH2FcPL","Similar","都受到干预",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_DTx4dnZsHvRygtb","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3Eyf33FjaNxvyd5","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_V5c8BmAIjmhcu1b","Different",NA,"新冠病毒",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_bDvD4UNEimMlLUd","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2BhBtb0Gy8hbh6C","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_cASobwvpcmyC3zX","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1KkAw2QhSe5rzkj","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_22snR3BQH0aMBDn","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_10pe65DDRyTw651","Different",NA,"台湾是我们中国的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Nakj86KXgCt2Fh","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3hi6Q7HqRnGM1uB","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_xnMAXiRez5rMOqd","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3pmMjSh2cdwQyk6","Different",NA,"台湾是中国的一部分   乌克兰是国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_eboHvEYUlqCYsz7","Similar","都是为了争取原本属于自己的领土，为了早日回归",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_OwlZD4XX2OW7m3T","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_79sN00oOvIHN2Nz","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2zARcFOya6kD74x","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_vjk76objeT6UA8N","Different",NA,"台湾只是地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_11gsw0J9EPY8bA6","Different",NA,"台湾是我们的领土",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2zOuVa5TkxnUJ7A","Different",NA,"因为台湾属于中国",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1LiH5arHJE66h43","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2Cpvrepl72k9MhL","Different",NA,"乌克兰的情况和台湾的是完全不同的，台湾本来一直就属于是中国的领土。而美国是没有权利来插手台湾的事务的。",0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_sFmEjlgZjY1RHeV","Similar","同样的军事地位和意义",NA,1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2AGutW9v3pMhYF3","Similar","都是被分割出来得国家，都受到了美国的管理",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3PZG2k8PjyeFKt2","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1CeA8TWynVS6FzE","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_21sqyBSGzMnxLCD","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2EhIohvm6NvOVpX","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_pAgrPrQxZjfn4MF","Different",NA,"台湾不是国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1lfMJ8XKaA2BLKJ","Different",NA,"台湾本来就是同族同宗的中国固有领土",0,0,1,0,0,0,1,0,0,0,"The repsonse mentions ethnicity",0,0
+"R_2660z8zAzJ1w3IO","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1l4wnaHBknN98QE","Different",NA,"台湾不是国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_25Zmy93oFUM6aJh","Similar","都不妥协",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2zMjukh0oxx3IAV","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_20SuGiMVOwPQopw","Different",NA,"台湾是中国的一部分，乌克兰是拥有主权的国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_XvojjHtJKTeZqVz","Similar","都被美国当棋子",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1N4wXPA1XjIa3uj","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2YFYtJw372QxuEW","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3M3QC2TVEpE0cam","Similar","都是受西方和美国鼓动起来跟大国作对",NA,0,1,0,0,1,0,NA,0,0,0,"I am uncertain if I should code international community as 1 as the answer mentions western countries; and if I should code great power politics as 1 since it doesn’t explicitly mention relations between China/Russia and the US",0,0
+"R_p00dliIASXdpxAd","Similar","都有美国的参与",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1hMdP1ckFfZapGG","Similar","有独立的政策和思想",NA,0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_3CJA3DtWMML1fMN","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_32Xg3AIMstuRcmz","Similar","都是外国干涉",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_1LA0ar91JmmaINS","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_VI3piWrbsB0Hp29","Similar","都是原国家的一部分，被分割出来了",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3DfBzVuaOnqbtBv","Different",NA,"因为台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2SfvPyP15nmCeJO","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3QQ21N0SQslIhU4","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2Pq8ZSz9vwNab6I","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_UuzYVi50zR25mJr","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_7NYLs5Sm9jTJU2J","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3GDrOZwVr2sGRbU","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1rPkKwXQ16mHiYp","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2RXhs5N1BycmviO","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_AidQmDpPS8uQiZz","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3KqMGzDpKClg5zt","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_ssO3iL3Cfzd4qsN","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3kBYC4wzOkIB3L4","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3PTw6I4Jzg4aqhK","Different",NA,"经济遇到的问题不一样。",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_cI3TSSn6Uo7MhpL","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3ExIJ9rEodPfBcD","Similar","地缘政治非常相似",NA,1,0,0,0,0,0,NA,0,0,0,"I am not sure if the geopolitical environment here equals geopoiltical value of Ukraine/Taiwan",0,0
+"R_1PSoKsFwdaJEMBH","Different",NA,"思想的向往和需求不同",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_22IYOQbg5c0OC9E","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3k6TE8P3XqeDOEM","Different",NA,"乌克兰是一个国家，台湾是中国的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3ewbaWByvEKNy4r","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1BY3F8aRIHdFS3u","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_x94rU5FGH0P2rO9","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2wvOsrFiVdJ5PEo","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3lsKe6zwEVwpbXt","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2VgT2xdCMg5Nu0N","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_RF9ksLr5KcjDICl","Different",NA,"新冠病毒",NA,NA,NA,NA,NA,NA,NA,0,NA,1,NA,NA,NA
+"R_3HU2xoLorbjc0MR","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2PkhDmyRmfXRyRk","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2S8kL7pFpdd9N6t","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1OpDU0mn9cOepes","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_25MeNz1VOSIdzLc","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3smNhfaUJxXjJAn","Different",NA,"台湾是中国领土的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1qU2tNZ6M8kYdt8","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_yZSuRx3wEK3crRv","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1HnOTsYwJrLAIwf","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_85GyGp22aOXg83D","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_dgwP4m2qCOrJ6Ex","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3ELKcAI2Exq1uJv","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_PAJIe8Mjj9SnoCl","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2CrHMD6JgytkfpP","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_VXqPyfcpf02tCCJ","Similar","都是属于原国家的一部分，都被美国控制",NA,0,1,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2wvl4FgnAMeaDIJ","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1HdXIE2dinqOqBB","Similar","都被美国耍的团团转",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_1Q6piG53f1Bizmc","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2sTupKtwvEJ11RE","Different",NA,"台湾和中国是一个整体",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3fiV8MQFIrImNh4","Different",NA,"台湾只是个地区，乌克兰是主权国家",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_0JMWpqExGH2OM6d","Different",NA,"因为台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_DAHnLw5Jo8j8EXn","Similar","不太清楚",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1jOF8Cll1qMybYj","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_R8MrqcKj4H4e5qx","Different",NA,"忘记了",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_3pgxJZSfAWAeA42","Similar","都有美国支撑",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_28UPmRJHYjfxiuv","Similar","都是属于美国干涉",NA,0,1,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_2fwFLMW6655Yn66","Similar","情况都比较的复杂",NA,0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2TRe7X1yzebkiG6","Different",NA,"都有相同的特点",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_1f1SjKCNlpVq7Ua","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_214IJEHGslZDSNl","Different",NA,"台湾是中国不可分割的一部分，而乌克兰是因为想加入北约给俄罗斯带来了潜在的威胁",0,0,1,0,1,0,NA,0,0,0,"I interpret NATO as international community",0,0
+"R_3fvP3VN49XQsyfn","Similar","都属于被分割出来的一部分",NA,0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_21zhonJr0yA261T","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3IXidqHtV0gOnfX","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1pPZa0Zj7GeCrMo","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1N4IzEHoIgSbqtR","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3MyZa7ZK5BSwS3x","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_W29w6XbQPP2tjr3","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_cT24Bo0JauUsBB7","Similar","都被美国挡枪使",NA,0,1,0,0,1,0,NA,0,0,0,NA,NA,0
+"R_2VDT4gWCHdUzhMC","Similar","都属于原来国家分裂出来的一部分，都被受美国摆布",NA,0,1,1,0,1,0,NA,0,0,0,NA,NA,0
+"R_2Si9zVm0DLxfsm3","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_XB8ucdj0NxZC9r3","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1OPi5ESfWcYF5Wn","Different",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1yUNpEL9GacAT97","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1oopMlMGroHScro","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_vq9Bzy2Ifigq66R","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_C80Qmat4Gy0ZcAN","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_e4gEHSP9rUnxRF7","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2sSwkZX62EpDV0V","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3kiAZy2eZWnf8Ho","Different",NA,"台湾本来就是中国的领土，是中国领土不可分割的一部分",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Zm0THXabtMZXuWR","Different",NA,"一个是国家一个是地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_2wKL6pHWutqfTj3","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2CQxq3m2KuBD7Se","Different",NA,"态度",0,0,0,0,0,0,NA,0,1,0,NA,NA,0
+"R_2TQMO986ir3jDDm","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_DccdATRFIEv6ikh","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_bfoziAt6JkqMxkR","Different",NA,"乌克兰是属于俩个国家的问题。台湾问题是属于一个国家的问题",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_W9zbM8gxLjInYrf","Different",NA,"形式不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2SGpUMjhtor9D1A","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_SSE8imIv0FVXj0d","Different",NA,"因为台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_3iUyifS5RpIuWRG","Different",NA,"与乌克兰接壤的是很多北约国家，台湾则不是",1,0,0,0,0,0,NA,0,0,0,NA,NA,0
+"R_3hcGxwlOEQrwS0L","Different",NA,"因为台湾是中国的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_eFqGMyPsIVHtOsV","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_30wM052LdLKzwEt","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_3IPLcFOTf9isYJ1","Different",NA,"形势不同",0,0,0,0,0,0,NA,1,0,0,NA,NA,0
+"R_2dNjvpzQmug8bXf","Different",NA,"乌克兰是国家，台湾是地区",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_1pGxa4GPHIhA1e6","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1jwD8F7kZkzgZAj","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2WIGLNGGMwTH046","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_DlfI9oK9ecvhFN7","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_9WUTuSJxdqYT4fT","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1PYHRmDfvDwfLqS","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2QWlqIpjNl1Seia","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1F3MyYn6M7ijQhl","Similar",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_ZqSaNyDQq2Lchqh","Different",NA,"台湾一直是中国的，台湾大部分民众是愿意会归的",0,0,1,0,0,0,NA,0,0,0,NA,NA,0
+"R_Bxoz6VF0Pgk6E8h","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2cdOC4mspDxtfKC","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_2qn3jRwr4H3g55B","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_RWYHhwsXCPAnlgl","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1hT50NOoBGLbvNj","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_82PmPR9lLfwEx3j","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
+"R_1SzbW4JEemS7k53","I don't know",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,NA,NA
