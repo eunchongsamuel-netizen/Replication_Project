@@ -1,0 +1,84 @@
+---
+title: "Part2_Replication_Submission"
+author: "Eunchong Samuel Kim"
+format: pdf
+editor: visual
+---
+
+# Causal Diagram
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+library(dagitty)
+library(ggdag)
+
+# [Main Nodes]
+# T = framing of U.S. response to the Ukraine crisis (treatment)
+# R = perceived U.S. resolve
+# D = belief about U.S. defense of Taiwan
+# Y = Chinese attitude toward Taiwan policy
+
+# [Demographic Controls Included by Authors]
+# S = sex
+# A = age
+# E = ethnicity
+# U = urban residence
+# C = education
+# G = region
+
+# [Proposed Omitted Variable]
+# P = subjective economic perception
+
+dagified <- dagify(
+  R ~ T,
+  D ~ R,
+  Y ~ D + S + A + E + U + C + G + P,
+  exposure = "T",
+  outcome = "Y"
+)
+
+ggdag(dagified)
+```
+
+```         
+
+**Main Nodes**  
+- T = framing of U.S. response to the Ukraine crisis (treatment) 
+- R = perceived U.S. resolve 
+- D = belief about U.S. defense of Taiwan 
+- Y = Chinese attitude toward Taiwan policy  
+
+**Demographic Controls Included by Authors**  
+- S = sex 
+- A = age 
+- E = ethnicity 
+- U = urban residence 
+- C = education 
+- G = region  
+
+**Proposed Omitted Variable**  
+- P = subjective economic perception
+```
+
+The CCRD hypothesis applied to the prediction of what the policy preference on Taiwan would be for the Chinese public that has a certain perception toward the US's resolve against Russian aggression in Ukraine is as follows: A weaker (stronger) US response to Russian aggression in Ukraine will make the Chinese public believe that China should be more (less) assertive toward Taiwan. There are 3 underlying distinct assumptions for the hypothesis, but they are probabilistic rather than strictly necessary factors, in that a violation of any one of these assumptions would decrease the likelihood of the new challenger's preference toward a protégé being affected by a defender's past action in a crisis (Myrick and Wang 4).
+
+The OLS model I reproduced from the paper is related to the third assumption of deterrence by reputation, which focuses on the outcome of the policy preferences toward Taiwan from the Chinese public through a survey experiment (Myrick and Wang 6, 8). So it follows a logic of the independent variable—the treatment of randomly assigning respondents either into a group with a "Strong" or "Weak" US resolve frame—affecting the dependent variable—the preferred Chinese assertiveness toward Taiwan—in an environment of controlled demographic covariates (Myrick and Wang 7–8). However, this logic requires that the treatment group form a certain perception of the US's reputation from the frame, and that perception is transferred over to the context of the cross-strait issue from Eastern Europe. Moreover, even though the authors stated that each of the assumptions is distinct and has a probabilistic relationship to the outcome, I identify assumptions 1 and 2 to be of mediating functions in a significantly probabilistic manner in the process of identifying the effect of the treatment on the outcome that indicates the will of the people (Myrick and Wang 4). Therefore, in the DAG, assumptions 1 and 2, or the steps of reputation formation and reputation transfer, come between the treatment and deterrence outcome as a mechanistic process.
+
+As for the preregistered demographic covariates that are controlled, they are dedicated to being applied to the people's choice of a certain policy preference, which leads us to the next important question: If the treatment group was randomly assigned in the first place to prevent respondents' preexisting characteristics from rendering the treatment assignment biased, why redundantly include the controlled variables in the OLS between the IV and DV? To understand this choice, we first need to understand what the covariates mean to the model. Different characteristics of the individuals in the sample population, such as sex, age, ethnicity, urban residence, education, etc., could impact the CCRD hypothesis (Myrick and Wang 8). The paper calls for a random assignment before the application of the treatment, preventing pre-treatment characteristics from distorting the comparison between the treatment groups. Hence, these covariates aren't confounders, mediators, or colliders, as they fundamentally bear no causal relations to the IV. Instead, as shown in the DAG, they bear causal relations to the DV, which could interfere with the process of identifying its independent relation to the IV. Despite the random assignment that should prevent respondents' pre-treatment characteristics from affecting which treatment they receive, the authors chose to control for these variables. I believe that this could potentially improve precision, as different demographic characteristics could still affect the outcome variable even if they bear no causal relationship to the treatment. The authors aim to measure how much of a difference the Strong framework and the Weak framework produce in the responses of the respondents (Myrick and Wang 11–12). The DAG identifies the estimand as the causal effect of the treatment variable on the outcome variable, which can be identified because the treatment is randomly assigned (Myrick and Wang 7).
+
+The authors themselves identified the sample population as consisting of individuals who were "wealthier, more educated, and more politically engaged" than the average person, which raises a separate question of external validity that controlling for these variables does not necessarily resolve. The authors do address the possibility of omitted variables such as nationalism shaping the attitudes the respondents each form in the treatment and outcome stages, so they identify the framing experiment in a controlled environment as the way to directly assess how the IV influences the DV (Myrick and Wang 7). If assumptions 1 and 2 of the CCRD are seen as mediators to the outcome of assumption 3, then a violation of any of these assumptions could result in a failure to observe a treatment effect. For the reputation formation assumption, if a defender's action in the first crisis is ambiguous in its resolve or there are fixed perceptual biases a challenger has towards a defender, the respondents may fail to form an expected perception of resolve from the treatment. For the transfer of reputation, if a new challenger perceives important differences between the crisis of reference and its own, the respondents might fail to transfer their perception of resolve to their own issues. For deterrence by reputation, if the Chinese public has a fixed view towards Taiwan or interprets signals of US resolve to underwrite Taiwan's independence, then public opinion toward a deterrence policy might not form (Myrick and Wang 4–6). The fixed view towards Taiwan is what the authors identified as the reason for the OLS producing an estimated treatment effect that was not statistically significant (Myrick and Wang 13). These violations all are involved in determining the result of the OLS model, but the authors haven't really defined nor distinguished them in a clear way that allows us to know which is an active causal variable, but I consider their functionality to assume such a role. Each assumption has its own violations to stave off, which could in turn be transformed into the concept of causal variables affecting the respective assumptions. For example, assumption 1 being violated by a challenger's fixed perception towards a defender could be understood as the variable of the challenger's fixed perception towards a defender affecting whether reputation formation occurs, but not being caused by the treatment itself (Myrick and Wang 4). While I wanted to add this to the DAG as well, due to the equivocal and convoluted nature of changing some of these violations to a clear variable, I make this dynamic apparent through text, except for the main omitted variable addressed today. This process is an interpretive one, and I took that process to identify what the omitted variable could be for the model.
+
+I think the perceived personal economic circumstances of each respondent could be the factor that sways the response in different ways despite the same transfer of reputation. On the DAG, it is presented as one of the covariates that could affect the DV despite bearing no causal relationship with the IV. I believe it is relevant/important because a case could be made that economic perceptions do affect how Chinese public opinion could shift towards a Hard-Line Nationalist or not in using military aggression against Taiwan, with a pessimistic outlook indicating a decreased likelihood of such a change (Lin and Chen). With that finding, I suspect that individual perceptions of one's own economic circumstances could bear a causal relationship with the outcome variable in the model. In the paper or codebook, there was no variable the authors considered that corresponded to this proposed missing variable. There is an `income_num` variable, which is a numeric value of respondents' self-reported income category, but it was neither included in the OLS model nor does it represent the concept of self-perceived economic circumstances, making it an infeasible defensible proxy (Myrick and Wang, *Codebook* 3). This does not mean that the proposed variable cannot be measured or proxied, but that the authors do not have data for it or a defensible proxy in the existing dataset. Therefore, the causal claim for including this variable rests on the violations that are presented for the assumptions and on the premise that they could be transferred into causal variables, since they functionally play the role of variables affecting each respective assumption.
+
+To this proposed inclusion of a variable that is claimed to be omitted, the following are some of the possible authors' responses to this. First would be the questioning of the relationship of how subjective economic perceptions affect deterrence preference. Sufficient theoretical and literature support should be necessary for this. Second is saying that the `income_num` may already capture some relevant economic indicators. Third is that the random assignment in the treatment stage means omitting the variable of subjective economic perceptions does not invalidate the estimand of the authors. Fourth is that the proposed omitted variable itself is already part of the process of assumption 2 and how it could be violated, meaning that subjective economic perceptions could be the very contributor to how respondents view the two cases differently. However, to the last point, I respond that my concern is different in that even after a successful transfer in assumption 2, the omitted variable is about how it conditions the final deterrence response. The bottom line for my proposal is that while the authors' causal estimate may be valid, an important source of variation in the deterrence mechanism remains unexplored.
+
+## Works Cited
+
+Lin, Kuan-Chia Joshua, and Chih-Jou Jay Chen. “Totalitarian Influence and War Support in China: Shaping Public Opinion on Ukraine and Taiwan.” *The Sociological Review*, vol. 74, no. 2, 2026, pp. 329–355. doi:10.1177/00380261261423712.
+
+Myrick, Rachel, and Chen Wang. *Codebook for the Variables Used in “Today Ukraine, Tomorrow Taiwan? Assessing U.S. Reputation and Deterrence across International Crises.”* 2026.
+
+Myrick, Rachel, and Chen Wang. “Today Ukraine, Tomorrow Taiwan? Assessing US Reputation and Deterrence across International Crises.” *International Studies Quarterly*, vol. 70, no. 1, 2026, article sqag007. doi:10.1093/isq/sqag007.
