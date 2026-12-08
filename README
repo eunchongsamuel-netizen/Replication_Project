@@ -1,16 +1,27 @@
 # Myrick and Wang (2026) Replication
 
 ## Paper
-Today Ukraine, Tomorrow Taiwan? Assessing U.S. Reputation and Deterrence across International Crises
+*Today Ukraine, Tomorrow Taiwan? Assessing U.S. Reputation and Deterrence across International Crises*
 
 ## Data Source
-In the codebook, the authors indicate that open_end_response_coding.csv contains manually coded open-ended responses, while reputation_us_china_data.csv contains the original survey data. The codebook also states that the variables used in the analysis were recoded, transformed, or derived from the original data, and the code for these transformations is provided in their replication file.
+In the codebook, the authors indicate that `open_end_response_coding.csv` contains manually coded open-ended responses, while `reputation_us_china_data.csv` contains the original survey data. The codebook also states that the variables used in the analysis were recoded, transformed, or derived from the original data, and the code for these transformations is provided in their replication file.
 
 ## R Version
 R version 4.6.1 (2026-06-24 ucrt)
 
 ## Packages
-No additional packages required. 
+`library(lmtest)` and `library(sandwich)` are required for `03_diagnostics.R`.
 
 ## Files and Outputs
-File('01_reproduce_main_result.R'), Outputs(Regression results in Online Appendix Table A3, Model 2)
+
+**Scripts**
+- `01_reproduce_main_result.R` (Replication Project 01)
+- `03_diagnostics.R` (Replication Project 03)
+- `reputation_us_china_replication.R` (Myrick and Wang's original coding)
+
+**Outputs**
+- `model2_standard_diagnostics.png`
+- `reputation_treatment_distribution.png`
+- `residuals_vs_treatment.png`
+- `taiwan_assertiveness_distribution.png`
+- `treatment_vs_assertiveness.png`

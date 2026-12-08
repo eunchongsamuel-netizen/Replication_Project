@@ -53,3 +53,11 @@ m2 <- lm(china_taiwan_num ~ reputation_treatment +
          data = d2[which(is.na(d2$china_taiwan_num)==FALSE),])
 
 summary(m2)
+
+nrow(d2)
+
+table(d2$reputation_treatment, useNA = "ifany")
+
+summary(d2$china_taiwan_num)
+
+table(d2$china_taiwan_num, useNA = "ifany")

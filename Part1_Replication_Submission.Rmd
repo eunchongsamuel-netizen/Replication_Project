@@ -2,13 +2,12 @@
 title: "Part1_Replication"
 author: "Eunchong_Samuel_Kim"
 date: "2026-10-24"
-output: html_document
+output: pdf_document
 
 ---
 ## Paper Overview
 
-Today Ukraine, Tomorrow Taiwan? Assessing US Reputation and Deterrence across International Crises by Myrick and Wang explores the question of “when do a defender’s past actions in a crisis impact a new challenger’s policy preferences and outcomes in an entirely separate crisis?” by testing three underlying assumptions in the existing literature on Cross-Crisis Reputational Deterrence (CCRD)—a hypothesis concerning whether a state’s weak response to an international crisis raises doubts in another state about its resolve to uphold its commitments. Of these three underlying assumptions, the literature on “deterrence by reputation” is our focus because of its central position and statistical relevance. The paper investigates whether the causal logic of the assumption—“that a challenger’s foreign policy position on a given issue is substantively impacted by expectations about how its adversary (the defender) will behave”—is consistent with Chinese public opinion. Interestingly, this causal relationship yielded evidence that the predictions of CCRD were insufficient in explaining whether perceptions of the US response to Russian aggression against Ukraine would raise the Chinese public’s assertiveness toward Taiwan. In other words, the reputation of the US had little deterrent effect on Chinese public opinion. This is because the assumption was ultimately violated: the Chinese public held relatively firm beliefs on the Taiwan issue, undermining the proposed causal logic even when controlling for variables including demographics and age. This research not only helped assess the overarching CCRD hypothesis but also shed light on the specific conditions that may further contribute to our understanding of reputation in international politics.
-
+Today Ukraine, Tomorrow Taiwan? Assessing US Reputation and Deterrence across International Crises by Myrick and Wang explores the question of “when do a defender’s past actions in a crisis impact a new challenger’s policy preferences and outcomes in an entirely separate crisis?” by testing three underlying assumptions in the existing literature on Cross-Crisis Reputational Deterrence (CCRD)—a hypothesis concerning whether a state’s weak response to an international crisis raises doubts in another state about its resolve to uphold its commitments. Of these three underlying assumptions, the literature on “deterrence by reputation” is the focus of my replication because of its central position and statistical relevance. The paper investigates whether the causal logic of the applied assumption—that the public opinion of China concerning assertiveness toward Taiwan could be affected by the perceived resolve of the US against Russia's attack on Ukraine—is consistent with Chinese public opinion. In other words, this paper uses random assignment to causally infer the effect of the independent variable—the treatment variable of the sample population being assigned to either a “Strong” or “Weak” US resolve framework—on the dependent variable—the outcome variable of the responses by the sample population to the survey experiment asking how assertive China should be toward Taiwan. Interestingly, the coefficient on the “Weak” treatment framework was not statistically significant, providing no statistically significant evidence that perceptions of the US response to Russian aggression against Ukraine independently caused the Chinese public’s assertiveness toward Taiwan to shift. In sum, the reputation of the US had little deterrent effect on Chinese public opinion. The core tenets of the assumption were ultimately not supported: the Chinese public held relatively firm beliefs on the Taiwan issue, undermining the proposed causal logic even when controlling for variables including demographics and age. This research not only helped assess the overarching CCRD hypothesis but also shed light on the specific conditions that may further contribute to our understanding of reputation in international politics.
 ## Replication
 
 ## Published and Reproduced Results
@@ -34,4 +33,8 @@ The results shown in the published paper and my replicated data are essentially 
 ## Data Pipeline
 
 In the codebook, the authors indicate that `open_end_response_coding.csv` contains manually coded open-ended responses, while `reputation_us_china_data.csv` contains the original survey data. The codebook also states that the variables used in the analysis were recoded, transformed, or derived from the original data, and this construction code is provided in their replication file.
+
+## Repository Link
+https://github.com/eunchongsamuel-netizen/Replication_Project
+
 
